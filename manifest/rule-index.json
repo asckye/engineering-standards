@@ -407,267 +407,6 @@
       "since": "1.1",
       "replaces": []
     },
-    "ENG-01": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-01"
-      ]
-    },
-    "ENG-02": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-01"
-      ]
-    },
-    "ENG-03": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-02"
-      ]
-    },
-    "ENG-04": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-03"
-      ]
-    },
-    "ENG-05": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-06": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-07": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-08": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-09": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-10": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-11": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-versions",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-33"
-      ]
-    },
-    "ENG-12": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-versions",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-07",
-        "VND-08"
-      ]
-    },
-    "ENG-13": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-versions",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-06"
-      ]
-    },
-    "ENG-14": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-behavior",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-09"
-      ]
-    },
-    "ENG-15": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-behavior",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-13"
-      ]
-    },
-    "ENG-16": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-behavior",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-11"
-      ]
-    },
-    "ENG-17": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-behavior",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-12"
-      ]
-    },
-    "ENG-18": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-behavior",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "VND-10"
-      ]
-    },
-    "ENG-19": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-behavior",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-20": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-faults",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-21": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-structure",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-22": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-structure",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-23": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-structure",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-24": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-structure",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-25": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-structure",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "ENG-26": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
-      "anchor": "eng-behavior",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": [
-        "VND-12"
-      ]
-    },
     "GEN-ACC-01": {
       "skill": "general-engineering-standard",
       "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
@@ -4700,6 +4439,1770 @@
       "since": "2.1",
       "replaces": []
     },
+    "MCP-ENG-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-01",
+        "VND-01"
+      ]
+    },
+    "MCP-ENG-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-02",
+        "VND-01"
+      ]
+    },
+    "MCP-ENG-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-03",
+        "VND-02"
+      ]
+    },
+    "MCP-ENG-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-04",
+        "VND-03"
+      ]
+    },
+    "MCP-ENG-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-05"
+      ]
+    },
+    "MCP-ENG-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-06",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-06"
+      ]
+    },
+    "MCP-ENG-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-07",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-07"
+      ]
+    },
+    "MCP-ENG-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-08",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-08"
+      ]
+    },
+    "MCP-ENG-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-09",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-09"
+      ]
+    },
+    "MCP-ENG-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-10",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-10"
+      ]
+    },
+    "MCP-ENG-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-11",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-11",
+        "MCP-33"
+      ]
+    },
+    "MCP-ENG-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-12",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-12",
+        "VND-07",
+        "VND-08"
+      ]
+    },
+    "MCP-ENG-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-13",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-13",
+        "VND-06"
+      ]
+    },
+    "MCP-ENG-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-14",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-14",
+        "VND-09"
+      ]
+    },
+    "MCP-ENG-15": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-15",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-15",
+        "VND-13"
+      ]
+    },
+    "MCP-ENG-16": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-16",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-16",
+        "VND-11"
+      ]
+    },
+    "MCP-ENG-17": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-17",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-17",
+        "VND-12"
+      ]
+    },
+    "MCP-ENG-18": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-18",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-18",
+        "VND-10"
+      ]
+    },
+    "MCP-ENG-19": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-19",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-19"
+      ]
+    },
+    "MCP-ENG-20": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-20",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-20"
+      ]
+    },
+    "MCP-ENG-21": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-21",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-21"
+      ]
+    },
+    "MCP-ENG-22": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-22",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-22"
+      ]
+    },
+    "MCP-ENG-23": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-23",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-23"
+      ]
+    },
+    "MCP-ENG-24": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-24",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-24"
+      ]
+    },
+    "MCP-ENG-25": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-25",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "ENG-25"
+      ]
+    },
+    "MCP-ENG-26": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "MCP-ENG-26",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "ENG-26",
+        "VND-12"
+      ]
+    },
+    "MCP-PRO-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-01",
+        "PRO-01"
+      ]
+    },
+    "MCP-PRO-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-01",
+        "PRO-02"
+      ]
+    },
+    "MCP-PRO-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-03"
+      ]
+    },
+    "MCP-PRO-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-04",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-04"
+      ]
+    },
+    "MCP-PRO-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-03",
+        "PRO-05"
+      ]
+    },
+    "MCP-PRO-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-06",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-06"
+      ]
+    },
+    "MCP-PRO-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-07",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-07"
+      ]
+    },
+    "MCP-PRO-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-08",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-04",
+        "PRO-08"
+      ]
+    },
+    "MCP-PRO-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-09",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-09"
+      ]
+    },
+    "MCP-PRO-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-10",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-04",
+        "PRO-10"
+      ]
+    },
+    "MCP-PRO-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-11",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-11"
+      ]
+    },
+    "MCP-PRO-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-12",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-12"
+      ]
+    },
+    "MCP-PRO-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-13",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-13"
+      ]
+    },
+    "MCP-PRO-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-14",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-36",
+        "PRO-14"
+      ]
+    },
+    "MCP-PRO-15": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-15",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-36",
+        "PRO-15"
+      ]
+    },
+    "MCP-PRO-16": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-16",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-16"
+      ]
+    },
+    "MCP-PRO-17": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-17",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-17"
+      ]
+    },
+    "MCP-PRO-18": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-18",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-18"
+      ]
+    },
+    "MCP-PRO-19": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-19",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-19"
+      ]
+    },
+    "MCP-PRO-20": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-20",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-20"
+      ]
+    },
+    "MCP-PRO-21": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-21",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-21"
+      ]
+    },
+    "MCP-PRO-22": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-22",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-22"
+      ]
+    },
+    "MCP-PRO-23": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-23",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "PRO-23"
+      ]
+    },
+    "MCP-PRO-24": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-24",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-01",
+        "PRO-24"
+      ]
+    },
+    "MCP-PRO-25": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-25",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "MCP-PRO-26": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "MCP-PRO-26",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "MCP-TL-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-01"
+      ]
+    },
+    "MCP-TL-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-02"
+      ]
+    },
+    "MCP-TL-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-34",
+        "TL-03"
+      ]
+    },
+    "MCP-TL-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-07",
+        "MCP-08",
+        "TL-05"
+      ]
+    },
+    "MCP-TL-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-06",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-07",
+        "TL-06"
+      ]
+    },
+    "MCP-TL-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-07",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-08",
+        "TL-07"
+      ]
+    },
+    "MCP-TL-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-08",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-12",
+        "MCP-13",
+        "TL-08"
+      ]
+    },
+    "MCP-TL-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-09",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-12",
+        "TL-09"
+      ]
+    },
+    "MCP-TL-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-10",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-09",
+        "TL-10"
+      ]
+    },
+    "MCP-TL-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-12",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-10",
+        "TL-12"
+      ]
+    },
+    "MCP-TL-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-13",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-05",
+        "TL-13"
+      ]
+    },
+    "MCP-TL-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-14",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-11",
+        "TL-14"
+      ]
+    },
+    "MCP-TL-15": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-15",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "MCP-TL-16": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-16",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-34",
+        "TL-04"
+      ]
+    },
+    "MCP-TL-17": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-17",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-09",
+        "MCP-38",
+        "TL-11"
+      ]
+    },
+    "MCP-TL-18": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-18",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-18"
+      ]
+    },
+    "MCP-TL-19": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-19",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-15",
+        "TL-19"
+      ]
+    },
+    "MCP-TL-20": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-20",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-16",
+        "TL-20"
+      ]
+    },
+    "MCP-TL-21": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-21",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-16",
+        "TL-21"
+      ]
+    },
+    "MCP-TL-22": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-22",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-22"
+      ]
+    },
+    "MCP-TL-23": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-23",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-23"
+      ]
+    },
+    "MCP-TL-24": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-24",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-24"
+      ]
+    },
+    "MCP-TL-25": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-25",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-29",
+        "TL-25"
+      ]
+    },
+    "MCP-TL-26": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-26",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-14",
+        "MCP-30",
+        "TL-26"
+      ]
+    },
+    "MCP-TL-27": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-27",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-27"
+      ]
+    },
+    "MCP-TL-28": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-28",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-31",
+        "TL-28"
+      ]
+    },
+    "MCP-TL-29": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-29",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-19",
+        "TL-29"
+      ]
+    },
+    "MCP-TL-30": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-30",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-19",
+        "TL-30"
+      ]
+    },
+    "MCP-TL-31": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-31",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-20",
+        "TL-31",
+        "TL-43"
+      ]
+    },
+    "MCP-TL-32": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-32",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-21",
+        "TL-32"
+      ]
+    },
+    "MCP-TL-33": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-33",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-33"
+      ]
+    },
+    "MCP-TL-34": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-34",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-34"
+      ]
+    },
+    "MCP-TL-35": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-35",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-35",
+        "TL-35"
+      ]
+    },
+    "MCP-TL-36": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-36",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-19",
+        "MCP-21",
+        "TL-36"
+      ]
+    },
+    "MCP-TL-37": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-37",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-11",
+        "TL-37"
+      ]
+    },
+    "MCP-TL-38": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-38",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "TL-38"
+      ]
+    },
+    "MCP-TL-39": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-39",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-19",
+        "TL-39"
+      ]
+    },
+    "MCP-TL-40": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-40",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-14",
+        "MCP-30",
+        "TL-40"
+      ]
+    },
+    "MCP-TL-41": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-41",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-12",
+        "TL-41"
+      ]
+    },
+    "MCP-TL-42": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-42",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-07",
+        "TL-42"
+      ]
+    },
+    "MCP-TL-43": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-43",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-11",
+        "MCP-12",
+        "TL-15"
+      ]
+    },
+    "MCP-TL-44": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-44",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-13",
+        "TL-16"
+      ]
+    },
+    "MCP-TL-45": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "MCP-TL-45",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-14",
+        "TL-17"
+      ]
+    },
+    "MCP-VER-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VER-01"
+      ]
+    },
+    "MCP-VER-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-37",
+        "VER-02"
+      ]
+    },
+    "MCP-VER-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VER-03"
+      ]
+    },
+    "MCP-VER-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VER-04"
+      ]
+    },
+    "MCP-VER-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VER-05"
+      ]
+    },
+    "MCP-VER-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-06",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VER-06"
+      ]
+    },
+    "MCP-VER-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-07",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VER-07"
+      ]
+    },
+    "MCP-VER-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-08",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-39",
+        "VER-08"
+      ]
+    },
+    "MCP-VER-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-09",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VER-09"
+      ]
+    },
+    "MCP-VER-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-10",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-38",
+        "VER-10"
+      ]
+    },
+    "MCP-VER-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-11",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-41",
+        "VER-11"
+      ]
+    },
+    "MCP-VER-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-12",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-41",
+        "VER-12"
+      ]
+    },
+    "MCP-VER-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-13",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "2.0",
+      "replaces": [
+        "VER-13"
+      ]
+    },
+    "MCP-VER-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "MCP-VER-14",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VER-14"
+      ]
+    },
+    "MCP-WS-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-22",
+        "WS-01"
+      ]
+    },
+    "MCP-WS-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-22",
+        "WS-02"
+      ]
+    },
+    "MCP-WS-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-03"
+      ]
+    },
+    "MCP-WS-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-23",
+        "WS-04"
+      ]
+    },
+    "MCP-WS-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-23",
+        "WS-05"
+      ]
+    },
+    "MCP-WS-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-06",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-24",
+        "WS-06"
+      ]
+    },
+    "MCP-WS-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-07",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-25",
+        "WS-07"
+      ]
+    },
+    "MCP-WS-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-08",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-08"
+      ]
+    },
+    "MCP-WS-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-09",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-09"
+      ]
+    },
+    "MCP-WS-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-10",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-10"
+      ]
+    },
+    "MCP-WS-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-11",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-25",
+        "WS-11"
+      ]
+    },
+    "MCP-WS-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-12",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-25",
+        "WS-12"
+      ]
+    },
+    "MCP-WS-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-13",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-26",
+        "WS-13"
+      ]
+    },
+    "MCP-WS-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-14",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-14"
+      ]
+    },
+    "MCP-WS-15": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-15",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-15"
+      ]
+    },
+    "MCP-WS-16": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-16",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-16"
+      ]
+    },
+    "MCP-WS-17": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-17",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-18",
+        "WS-17"
+      ]
+    },
+    "MCP-WS-18": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-18",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-18"
+      ]
+    },
+    "MCP-WS-19": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-19",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-19"
+      ]
+    },
+    "MCP-WS-20": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-20",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-18",
+        "WS-20"
+      ]
+    },
+    "MCP-WS-21": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-21",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-21"
+      ]
+    },
+    "MCP-WS-22": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-22",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-22"
+      ]
+    },
+    "MCP-WS-23": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-23",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-23"
+      ]
+    },
+    "MCP-WS-24": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-24",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-24"
+      ]
+    },
+    "MCP-WS-25": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-25",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-25"
+      ]
+    },
+    "MCP-WS-26": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-26",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-26"
+      ]
+    },
+    "MCP-WS-27": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-27",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-27"
+      ]
+    },
+    "MCP-WS-28": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-28",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-28"
+      ]
+    },
+    "MCP-WS-29": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-29",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-29"
+      ]
+    },
+    "MCP-WS-30": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-30",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-30"
+      ]
+    },
+    "MCP-WS-31": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-31",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-31"
+      ]
+    },
+    "MCP-WS-32": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-32",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-32"
+      ]
+    },
+    "MCP-WS-33": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-33",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-33"
+      ]
+    },
+    "MCP-WS-34": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-34",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-34"
+      ]
+    },
+    "MCP-WS-35": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-35",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-35"
+      ]
+    },
+    "MCP-WS-36": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-36",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-36"
+      ]
+    },
+    "MCP-WS-37": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-37",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-37"
+      ]
+    },
+    "MCP-WS-38": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-38",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-38"
+      ]
+    },
+    "MCP-WS-39": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-39",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-39"
+      ]
+    },
+    "MCP-WS-40": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-40",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-40"
+      ]
+    },
+    "MCP-WS-41": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-41",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-41"
+      ]
+    },
+    "MCP-WS-42": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-42",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-42"
+      ]
+    },
+    "MCP-WS-43": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-43",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "WS-43"
+      ]
+    },
+    "MCP-WS-44": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-44",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "WS-44"
+      ]
+    },
+    "MCP-WS-45": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "MCP-WS-45",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
     "MIG-05": {
       "skill": "desktop-app-standard",
       "file": "skills/desktop-app-standard/references/packaging.md",
@@ -4880,238 +6383,6 @@
       "since": "1.1",
       "replaces": []
     },
-    "PRO-01": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-revision",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-01"
-      ]
-    },
-    "PRO-02": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-revision",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-01"
-      ]
-    },
-    "PRO-03": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-revision",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-04": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-revision",
-      "level": "SHOULD NOT",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-05": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-errors",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-03"
-      ]
-    },
-    "PRO-06": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-list",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-07": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-list",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-08": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-state",
-      "level": "MUST NOT",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-04"
-      ]
-    },
-    "PRO-09": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-state",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-10": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-state",
-      "level": "MAY",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-04"
-      ]
-    },
-    "PRO-11": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-state",
-      "level": "MUST NOT",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-12": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-retry",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-13": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-retry",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-14": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-long",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-36"
-      ]
-    },
-    "PRO-15": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-long",
-      "level": "MAY",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-36"
-      ]
-    },
-    "PRO-16": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-long",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-17": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-transport",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-18": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-transport",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-19": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-transport",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-20": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-transport",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-21": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-transport",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-22": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-retry",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-23": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-transport",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "PRO-24": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/01-protocol.md",
-      "anchor": "pro-revision",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": [
-        "MCP-01"
-      ]
-    },
     "SEC-14": {
       "skill": "desktop-app-standard",
       "file": "skills/desktop-app-standard/references/local-software.md",
@@ -5156,466 +6427,6 @@
       "minTier": "M",
       "since": "1.1",
       "replaces": []
-    },
-    "TL-01": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-scope",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-02": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-scope",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-03": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-scope",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-34"
-      ]
-    },
-    "TL-04": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-scope",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-34"
-      ]
-    },
-    "TL-05": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-naming",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-07",
-        "MCP-08"
-      ]
-    },
-    "TL-06": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-naming",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-07"
-      ]
-    },
-    "TL-07": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-naming",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-08"
-      ]
-    },
-    "TL-08": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-naming",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-12",
-        "MCP-13"
-      ]
-    },
-    "TL-09": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-naming",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-12"
-      ]
-    },
-    "TL-10": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-description",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-09"
-      ]
-    },
-    "TL-11": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-description",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-09",
-        "MCP-38"
-      ]
-    },
-    "TL-12": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-description",
-      "level": "MUST NOT",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-10"
-      ]
-    },
-    "TL-13": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-description",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-05"
-      ]
-    },
-    "TL-14": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-11"
-      ]
-    },
-    "TL-15": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-input",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-11",
-        "MCP-12"
-      ]
-    },
-    "TL-16": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-input",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-13"
-      ]
-    },
-    "TL-17": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-14"
-      ]
-    },
-    "TL-18": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-19": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-input",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-15"
-      ]
-    },
-    "TL-20": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-output",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-16"
-      ]
-    },
-    "TL-21": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-output",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-16"
-      ]
-    },
-    "TL-22": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-output",
-      "level": "MAY",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-23": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-output",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-24": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-output",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-25": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-size",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-29"
-      ]
-    },
-    "TL-26": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-size",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-14",
-        "MCP-30"
-      ]
-    },
-    "TL-27": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-size",
-      "level": "MAY",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-28": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-size",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-31"
-      ]
-    },
-    "TL-29": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-19"
-      ]
-    },
-    "TL-30": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-19"
-      ]
-    },
-    "TL-31": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-20"
-      ]
-    },
-    "TL-32": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-21"
-      ]
-    },
-    "TL-33": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-34": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-35": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-batch",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-35"
-      ]
-    },
-    "TL-36": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-19",
-        "MCP-21"
-      ]
-    },
-    "TL-37": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-11"
-      ]
-    },
-    "TL-38": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-input",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "TL-39": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-19"
-      ]
-    },
-    "TL-40": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-size",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": [
-        "MCP-14",
-        "MCP-30"
-      ]
-    },
-    "TL-41": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-naming",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": [
-        "MCP-12"
-      ]
-    },
-    "TL-42": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-naming",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": [
-        "MCP-07"
-      ]
-    },
-    "TL-43": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/02-tool-design.md",
-      "anchor": "tl-errors",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": [
-        "MCP-20"
-      ]
     },
     "UI-03": {
       "skill": "desktop-app-standard",
@@ -5687,142 +6498,6 @@
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
-    },
-    "VER-01": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-contract",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VER-02": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-contract",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-37"
-      ]
-    },
-    "VER-03": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-contract",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VER-04": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-contract",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VER-05": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-contract",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VER-06": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-tests",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VER-07": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-tests",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VER-08": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-tests",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-39"
-      ]
-    },
-    "VER-09": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-real",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VER-10": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-real",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-38"
-      ]
-    },
-    "VER-11": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-evals",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-41"
-      ]
-    },
-    "VER-12": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-evals",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-41"
-      ]
-    },
-    "VER-13": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-evals",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VER-14": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/05-verification.md",
-      "anchor": "ver-real",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
       "replaces": []
     },
     "VIS-01": {
@@ -6516,424 +7191,6 @@
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
-    },
-    "WS-01": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-class",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-22"
-      ]
-    },
-    "WS-02": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-class",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-22"
-      ]
-    },
-    "WS-03": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-class",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-04": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-preview",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-23"
-      ]
-    },
-    "WS-05": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-preview",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-23"
-      ]
-    },
-    "WS-06": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-preview",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-24"
-      ]
-    },
-    "WS-07": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-25"
-      ]
-    },
-    "WS-08": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-09": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-10": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-11": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-25"
-      ]
-    },
-    "WS-12": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-25"
-      ]
-    },
-    "WS-13": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-26"
-      ]
-    },
-    "WS-14": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-15": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-16": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MAY",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-17": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-execution",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-18"
-      ]
-    },
-    "WS-18": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-execution",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-19": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-execution",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-20": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-execution",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": [
-        "MCP-18"
-      ]
-    },
-    "WS-21": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-unknown",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-22": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-unknown",
-      "level": "MUST NOT",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-23": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-unknown",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-24": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-unknown",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-25": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-unknown",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-26": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-audit",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-27": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-audit",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-28": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-29": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-30": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-31": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-32": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-33": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-34": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-input",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-35": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-input",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-36": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-37": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-38": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-39": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-40": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MAY",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-41": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-unknown",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-42": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-execution",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-43": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-audit",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "WS-44": {
-      "skill": "mcp-server-standard",
-      "file": "skills/mcp-server-standard/references/03-write-safety.md",
-      "anchor": "ws-approval",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.1",
       "replaces": []
     }
   }

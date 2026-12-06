@@ -37,13 +37,13 @@ SKILL_NAMESPACES = {
 # Skill folder: its row in the root README, and the file with its status line.
 RELEASED_PARTS = {
     "general-engineering-standard": ("所有项目", "references/contents.md"),
+    "mcp-server-standard": ("MCP 服务", "references/overview.md"),
     "hmi-standard": ("上位机", "references/rules.md"),
     "desktop-app-standard": ("桌面应用", "references/rules.md"),
     "web-app-standard": ("Web", "references/rules.md"),
     "mobile-app-standard": ("移动 App", "references/rules.md"),
 }
 DRAFT_PARTS = {
-    "mcp-server-standard": ("MCP 服务", "references/overview.md"),
     "machine-vision-standard": ("视觉", "references/rules.md"),
     "dashboard-standard": ("大屏", "references/rules.md"),
 }

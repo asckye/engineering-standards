@@ -1,91 +1,63 @@
-# 工程软件 MCP 开发规范
+# 工程与通用软件 MCP 服务规范
 
-状态：**草稿 0.2**。还没有用项目从零验证过。草稿阶段级别还可能调整，不按 [GEN-GOV-07](../../general-engineering-standard/references/00-purpose.md#purpose-gov) 升主版本。
+状态：4.0。
 
-本规范写给开发 MCP 服务的人和 AI 编码代理。检验标准有两条：模型第一次看到工具就能用对；模型出错时，真实工程不会被写坏。
+本规范面向开发与评审 MCP 服务的人和 AI 编码代理，吸收重型工业工程工作台（如 TIA Portal Openness、EPLAN 等）与通用 API 服务的实战验证经验定稿。核心检验标准有两条：**模型第一次看到工具就能用对；模型或通信出错时，真实工程与设备不会被写坏**。
 
-## 适用范围
+## <a id="mcp-profiles"></a>两类架构档位（Architecture Profiles）
 
-**适用：** 通过 MCP 连接工程软件或设备，并且能写入真实工程的服务。这类服务通常运行在用户本机或虚拟机中，一次服务一位工程师，写错的代价很高，也可能很久之后才被发现。
+MCP 服务的失败模式高度取决于底层目标是“无状态远程/数据接口”还是“单实例有状态桌面工程宿主”。每个 MCP 服务必须在 `README.md` 或采用记录中声明所属档位：
 
-**部分适用：** 多租户的远程服务和纯只读的查询服务。协议层和工具设计层仍然适用，但多租户远程服务的授权按 MCP 规范，不按 `PRO-19`、`PRO-23`。写入安全层和适配层按需要取舍，`WS-28`、`WS-29`、`WS-32` 始终适用。
+1. **Profile A：无状态 API / 资源包装型（Stateless Wrapper）**
+   - **典型场景**：SaaS REST API、数据库只读或事务接口、文档检索、无会话本地工具。
+   - **核心特征**：每次工具调用自包含，不依赖连接或进程内存中的隐式“当前工程”；所有写工具显式传入目标资源标识（`MCP-PRO-08`、`MCP-PRO-09`、`MCP-TL-45`）。
+2. **Profile B：有状态重型工程宿主型（Stateful Engineering Host）**
+   - **典型场景**：TIA Portal、EPLAN、CAD/CAE、EDA、IDE 自动化宿主（打开单个重型工程耗时数秒至数分钟、受厂商许可证与 COM STA/MTA 线程亲和约束、暴露数十至数百个细粒度工具）。
+   - **核心特征**：
+     - 允许通过显式生命周期工具（`Connect` → `Attach` / `Open` → 会话内操作 → `Save` → `Disconnect`）维护**单一权威会话状态**（`MCP-PRO-25`）；
+     - HTTP 传输下强制校验会话路由绑定（Session Affinity），拒绝无会话上下文的越权调用（`MCP-PRO-26`）；
+     - 宿主（Host）与厂商原生 SDK（COM / Native DLL）**强制进程隔离**（`MCP-ENG-02`），Worker 崩溃不拖死宿主协议层与未决审计账本。
 
-**等级：** 能写入真实工程的服务至少按 M 级。
+## 适用范围与等级
+
+- **等级要求**：纯只读本地辅助脚本可按 `S` 级；对外发布或能修改用户文件/业务数据的服务至少按 `M` 级；连接真实工业现场设备（PLC、驱动）或修改高价值工程资产（TIA / EPLAN / CAD 正式工程）的写链路按 `L` 级执行（支持按 [`GEN-GOV-14`](../../general-engineering-standard/references/00-purpose.md#GEN-GOV-14) 采用“整体 `M` + 写入安全子域 `L`”混合定级）。
+- **远程多租户服务**：协议层与工具设计层照常适用；多租户鉴权采用标准 OAuth 2.1 / OIDC（不按本机 `MCP-PRO-19`、`MCP-PRO-23`），不可信内容与路径安全（`MCP-WS-28`、`MCP-WS-29`、`MCP-WS-32`）始终适用。
 
 ## 五层结构
 
 | 层 | 文件 | 前缀 | 内容 |
 |---|---|---|---|
-| 协议层 | [01-protocol.md](01-protocol.md) | `PRO` | 按 MCP 修订固定；MCP 改版时主要改这一层 |
-| 工具设计层 | [02-tool-design.md](02-tool-design.md) | `TL` | 词表、描述、参数、结果、错误、大小 |
-| 写入安全层 | [03-write-safety.md](03-write-safety.md) | `WS` | 分级、预览、审批、结果未知、审计、不可信内容 |
-| 工程软件适配层 | [04-engineering-adapters.md](04-engineering-adapters.md) | `ENG` | 隔离、线程、版本注册、事务、API 证据 |
-| 验证层 | [05-verification.md](05-verification.md) | `VER` | 工具规格、契约快照、Agent 评测、实机核对 |
+| 协议层 | [01-protocol.md](01-protocol.md) | `MCP-PRO` | MCP `2026-07-28` 与 `2025-06-18` 兼容协商、Profile A/B 会话边界、断流重发、本机/HTTP 传输安全 |
+| 工具设计层 | [02-tool-design.md](02-tool-design.md) | `MCP-TL` | 双命名风格预设、根级 Schema 禁组合器、80+ 工具分档与上下文预算、单源示例库、结果与错误 |
+| 写入安全层 | [03-write-safety.md](03-write-safety.md) | `MCP-WS` | 分级、三段式写保护（`dryRun` + `planHash` + 备份）、500 ms 防误触审批、`unsettled` 未决账本、`workbench:<name>` 凭据引用 |
+| 工程软件适配层 | [04-engineering-adapters.md](04-engineering-adapters.md) | `MCP-ENG` | Host/Worker 进程隔离、STA/MTA 单元线程亲和、多版本编译与 API 证据、事务与弹窗拦截 |
+| 验证层 | [05-verification.md](05-verification.md) | `MCP-VER` | 工具规格、契约快照、单源示例校验、失败路径测试、Agent 评测、实机台账 |
 
-另有[工具规格模板](../assets/tool-spec.md)和[与工程开发规范 1.1 的对照表](handbook-mapping.md)。
+另有[工具规格模板](../assets/tool-spec.md)和[历史版本对照表](handbook-mapping.md)。
 
-## 级别怎么定
+## 级别与通用规范衔接
 
-级别按[工程开发规范 0.7](../../general-engineering-standard/references/00-purpose.md#purpose-levels) 的标准定：按违反规则的后果，不看现有项目做到了多少。在本规范里，这些后果具体包括：
+级别判定遵循[通用规范 0.7](../../general-engineering-standard/references/00-purpose.md#purpose-levels) 与 `GEN-META-01`。标 `[规范]` 的规则源自 MCP 官方规范要求。
 
-- 工程或数据被写坏，或者无法恢复、无法追查；
-- 写入绕过人的确认；
-- 凭据泄露，或写入能力暴露给预期以外的调用方；
-- 模型选错工具、传错数值，或误判目标有没有被改；
-- 目标软件或服务崩溃、挂起，工程师无法工作；
-- 违反 MCP 规范的必需项，或升级后现有客户端失效；
-- 对外声称了没有验证过的能力。
+[通用规范](../../general-engineering-standard/references/contents.md)照常适用；在本机或工控机运行的服务同时采用[桌面与本机软件规范](../../desktop-app-standard/references/rules.md)中的本机软件、Windows、打包和诊断规则；非 MCP 形态但经厂商 API 驱动工程软件的工具同样遵守[工程软件适配层](04-engineering-adapters.md)。
 
-标 `[规范]` 的规则来自 MCP 2026-07-28 规范本身，其余是本规范的决定。`PRO-02` 是例外：它规定本规范的前提，不按后果定级。
+本规范与通用规范或桌面规范存在差异处，以本规范以下明确细化为准：`MCP-WS-23`（调用级未决账本）细化 `GEN-ERR-08`；`MCP-WS-29` 细化 `GEN-SEC-07`；`MCP-WS-33` 细化 `GEN-SEC-12`；`MCP-WS-15`、`MCP-WS-16` 细化 `GEN-PRIN-04`、`GEN-SEC-03`；`MCP-ENG-15` 细化 `GEN-PRIN-01`；`MCP-WS-34` 细化本机管道规则；`MCP-PRO-18`、`MCP-PRO-19`、`MCP-PRO-23` 细化本机 HTTP 规则；`MCP-WS-25`、`MCP-PRO-13` 细化 `GEN-ERR-16`。服务将项目内容作为工具结果返回给用户自行配置的客户端时，不受 `GEN-AI-18`、`GEN-AI-21` 约束（[19.5](../../general-engineering-standard/references/19-ai.md#ai-data)），用户文档写明工具结果会经客户端发往所选模型即可。
 
-`MUST`、`SHOULD`、`MAY` 的含义和优先级与[工程开发规范 0.3](../../general-engineering-standard/references/00-purpose.md#purpose-read) 相同。
-
-## 和工程开发规范的关系
-
-[通用规范](../../general-engineering-standard/references/contents.md)仍然适用，包括代码规范、注释、易读易维护、错误处理、依赖、测试和 Git。本机运行的服务还要采用[桌面与本机软件](../../desktop-app-standard/references/rules.md)中的本机软件、Windows、打包和诊断规则。
-
-本规范取代工程开发规范 1.1 的领域 A（MCP 服务）和领域 C（工程软件自动化）。不做 MCP、但要经厂商 API 驱动工程软件的工具，也按[工程软件适配层](04-engineering-adapters.md)。本规范和通用规范或 `desktop-app-standard` 不一致时，以本规范为准。下面这些是明确的例外：`WS-29` 与 `GEN-SEC-07`，`WS-33` 与 `GEN-SEC-12`，`WS-15`、`WS-16` 与 `GEN-PRIN-04`、`GEN-SEC-03`，`ENG-15` 与 `GEN-PRIN-01`，`WS-34` 与 `SEC-14`，`PRO-18` 与 `SEC-17`，`PRO-19` 与 `SEC-16`，`WS-25`、`PRO-13` 与 `GEN-ERR-16`。服务把项目内容作为工具结果返回给用户配置的客户端时，不受 `GEN-AI-18`、`GEN-AI-21` 约束（[19.5](../../general-engineering-standard/references/19-ai.md#ai-data)），用户文档写明工具结果会经客户端发给所配置的模型。服务带 WPF 审批窗口时，再加[桌面应用](../../desktop-app-standard/references/rules.md)和[桌面界面](../../desktop-app-standard/references/ui.md)。规则对应关系和每处变化见[对照表](handbook-mapping.md)。
-
-
-## 项目怎么采用
-
-项目在[项目采用文件](../../general-engineering-standard/assets/project-adoption.md)或 README 的“工程规范”一行写明版本。做不到的规则登记为偏差：对 MUST 的例外写 ADR，偏离 SHOULD 写一行理由。规范不因为某个项目做不到而改变。
-
-已发布的工具名和字段属于已发布的对外契约，优先级高于本规范（[0.3](../../general-engineering-standard/references/00-purpose.md#purpose-read)），不为本规范改名，登记为偏差即可。还在 MCP 旧修订上的服务同样登记偏差，并写明迁移计划。
-
-## 目标协议
-
-本规范按 [MCP 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28/changelog) 编写。这次修订取消了协议会话和 `initialize` 握手，所有结果都带 `resultType`，服务端发起的请求改为多轮请求（MRTR），Tasks 移到了扩展。
-
-## 设计决定
-
-下面几处常有不同做法，本规范这样定：
-
-1. **协议：** 服务用 2026-07-28；官方 SDK 有稳定版本时用稳定版本。
-2. **命名：** 工具名带产品前缀，写成 `<产品>_<资源>_<动作>`；动作词是封闭词表；参数和结果字段用 snake_case。
-3. **结果：** 不强制统一信封，一个服务内结构一致。写工具必须用 `execution` 说清目标有没有被改。
-4. **错误：** 错误对象带 `code`、`message` 和 `retryable`。
-5. **审批结果：** 拒绝、过期和无可用窗口用不同的错误码，因为模型的下一步不同。
-6. **一次性项目：** 只有安全级别为“写入”、且只改这个一次性项目的操作可以免审批，是否一次性由服务端认定。
-
-进程模型按目标 API 定：目标软件有进程外 API 时用独立 worker 进程，只有插件 API 时用目标软件内的插件。本规范只规定隔离和故障时的行为。
+已发布的工具名、参数名和结果字段属于对外契约，在五级冲突裁决栈（`GEN-GOV-13`）中高于风格建议，**严禁仅因迎合命名风格而做破坏性改名**。
 
 ## 术语
 
 | 词 | 含义 |
 |---|---|
-| 服务 | MCP 服务进程，负责协议、策略、审批和审计 |
-| 目标 | 服务操作的工程软件或设备 |
-| 适配层 | 唯一调用目标 API 的代码，可能在独立进程或目标软件的插件中 |
-| 写入 | 任何改变目标、设备、配置或用户文件的操作 |
-| 写工具、本地工具 | 定义见[写入安全层](03-write-safety.md) |
-| 预览 | 不写入，返回变更清单 |
-| 计划 | 规划或预览得到的变更清单 |
-| 计划哈希 | 计划内容的摘要，用来把批准绑定到这份计划 |
-| 状态指纹 | 目标身份和受影响对象当前状态的摘要，用来发现批准之后的变化 |
-| 审批窗口 | 人独立操作的界面：服务自己的窗口或目标软件内的对话框 |
-| 一次性项目 | 服务创建和认定的 scratch 工程，可以随时丢弃 |
+| 宿主（Host） | MCP 服务主进程，负责协议协商、准入校验、人工审批、未决账本与防篡改审计 |
+| 工作进程（Worker）/ 适配层 | 隔离承载目标原生 SDK / COM 调用的子进程或受控插件 |
+| 目标（Target） | 服务操作的工程软件实例、工程文件或物理设备 |
+| 预览（Preview / `dryRun`） | 只读计算变更清单并签发 `planHash`，不写入目标、文件或设备 |
+| 计划哈希（`planHash`） | 绑定目标身份、受影响对象状态指纹、去敏参数摘要与输入文件哈希的摘要值 |
+| 未决账本（`unsettled` ledger） | 记录派发后结果未知（`OUTCOME_UNKNOWN`）调用的持久化清单，用于拦截同目标重复写入并在保存时告警 |
+| 工作台凭据引用（`workbench:<name>`） | 工具参数中代替明文口令传递的符号引用，由本机受保护 UI 采集并在最终派发前替换 |
+| 一次性项目（Scratch Project） | 由宿主在受控路径下创建和认定的试验副本，可随时丢弃 |
 
-## 路线图
+---
 
-- 下一版：用一个新的工程软件 MCP 项目从零试用，按结果调整规则和级别。
+[通用规范](../../general-engineering-standard/references/contents.md) · [下一层：01 协议层 →](01-protocol.md)

@@ -21,7 +21,7 @@ claude plugin install engineering-standards@asckye-standards
 | 项目类型 | Skill | 同时用 | 规则全文 | 状态 |
 |---|---|---|---|---|
 | 所有项目 | [general-engineering-standard](skills/general-engineering-standard/SKILL.md) | | [目录](skills/general-engineering-standard/references/contents.md) | 4.0 |
-| MCP 服务 | [mcp-server-standard](skills/mcp-server-standard/SKILL.md) | 桌面的本机部分 | [概述](skills/mcp-server-standard/references/overview.md) | 草稿 0.2 |
+| MCP 服务 | [mcp-server-standard](skills/mcp-server-standard/SKILL.md) | 桌面的本机部分 | [概述](skills/mcp-server-standard/references/overview.md) | 4.0 |
 | 上位机 | [hmi-standard](skills/hmi-standard/SKILL.md) | 桌面 | [规则](skills/hmi-standard/references/rules.md) | 4.0 |
 | 视觉 | [machine-vision-standard](skills/machine-vision-standard/SKILL.md) | 桌面，连 PLC 或供操作员操作时加上位机 | [规则](skills/machine-vision-standard/references/rules.md) | 草稿 0.2 |
 | 大屏 | [dashboard-standard](skills/dashboard-standard/SKILL.md) | Web 或桌面 | [规则](skills/dashboard-standard/references/rules.md) | 草稿 0.2 |
@@ -58,9 +58,7 @@ claude plugin eval . --allow-tools Write --no-publish
 
 ## 路线图
 
-- 通用规范下一版（计划中）：加入实测数据和按项目规模选用的清单。
-- MCP 规范：用一个新项目从零试用，再定 1.0。
-- 视觉、大屏：各用一个新项目试用，按结果调整规则和级别，再定 1.0。
+- 视觉、大屏：各用一个新项目从零试用，按实测结果校准规则和级别后再升正式版。
 
 ## 反馈
 

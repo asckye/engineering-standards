@@ -80,7 +80,7 @@ class CheckStandardsTests(unittest.TestCase):
     def test_must_missing_from_section_24_is_reported(self):
         self.write(f"{cs.GENERAL}/references/24-enforcement.md", "| 机制 | AB-01–02 |\n")
         self.write(f"{cs.GENERAL}/references/a.md", "- **MUST** `AB-01` 甲\n  - 理由 · 乙\n- **MUST** `AB-03` 甲\n  - 理由 · 乙\n")
-        self.write("skills/mcp-server-standard/references/a.md", "- **MUST** `CD-01` 甲\n  - 理由 · 乙\n")
+        self.write("skills/machine-vision-standard/references/a.md", "- **MUST** `CD-01` 甲\n  - 理由 · 乙\n")
         problems = cs.check_enforcement(self.root, self.rules())
         self.assertEqual(len(problems), 1)
         self.assertIn("AB-03", problems[0])
