@@ -1,0 +1,6220 @@
+{
+  "schemaVersion": 1,
+  "standardVersion": "3.0",
+  "rules": {
+    "ACC-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-criteria",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-criteria",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-criteria",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-package",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-package",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-package",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-package",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-cutover",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-cutover",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-handover",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ACC-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/27-acceptance-delivery.md",
+      "anchor": "accept-package",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-roles",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "AI-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-roles",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "AI-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-machine",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "AI-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-machine",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "AI-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-machine",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "AI-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-machine",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "AI-15": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-machine",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "AI-17": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-machine",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "AI-18": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-data",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-19": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-data",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-20": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-data",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-21": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-product",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-22": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-product",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-23": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-product",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-24": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-product",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-25": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-product",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-26": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-tools",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "AI-27": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/19-ai.md",
+      "anchor": "ai-tools",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ARC-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-layers",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-layers",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-layers",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-isolation",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-logging",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-logging",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-14": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-logging",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-15": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-logging",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-17": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-logging",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ARC-18": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/02-architecture.md",
+      "anchor": "arch-extend",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-tiers",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-tiers",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-tiers",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-tiers",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BLD-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "BLD-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "BLD-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "BUG-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/13-defects.md",
+      "anchor": "bugs-triage",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BUG-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/13-defects.md",
+      "anchor": "bugs-triage",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BUG-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/13-defects.md",
+      "anchor": "bugs-triage",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BUG-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/13-defects.md",
+      "anchor": "bugs-triage",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BUG-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/13-defects.md",
+      "anchor": "bugs-triage",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "BUG-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/13-defects.md",
+      "anchor": "bugs-triage",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CFG-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/08-configuration.md",
+      "anchor": "config",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CFG-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/08-configuration.md",
+      "anchor": "config",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CFG-04": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "local-dirs",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CFG-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/08-configuration.md",
+      "anchor": "config",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CMT-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-comments",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CMT-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-comments",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CMT-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-comments",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CMT-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-comments",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CMT-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-comments",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CMT-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-comments",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CMT-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-comments",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-14": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "CODE-15": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code-concurrency",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "CODE-16": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code-concurrency",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "CODE-17": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code-concurrency",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "CODE-18": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code-concurrency",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "CODE-19": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code-concurrency",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "CODE-20": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/03-code.md",
+      "anchor": "code-concurrency",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DAT-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "local-files",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DAT-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "local-files",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DAT-05": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "local-files",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DAT-06": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "local-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DAT-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/07-privacy.md",
+      "anchor": "privacy",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DAT-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/07-privacy.md",
+      "anchor": "privacy",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DAT-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/07-privacy.md",
+      "anchor": "privacy",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DAT-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/07-privacy.md",
+      "anchor": "privacy",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DAT-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/07-privacy.md",
+      "anchor": "privacy",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DEP-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps-integrity",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps-integrity",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DEP-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DEP-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DEP-14": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/14-dependencies.md",
+      "anchor": "deps",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DIAG-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "diag",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DIAG-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "diag",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DIAG-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "diag",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DIAG-04": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "diag",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DIAG-05": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "diag",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DIAG-06": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "diag",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DOC-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/20-documentation.md",
+      "anchor": "docs-structure",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DOC-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/20-documentation.md",
+      "anchor": "docs-structure",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DOC-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/20-documentation.md",
+      "anchor": "docs-adr",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DOC-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/20-documentation.md",
+      "anchor": "docs-adr",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DOC-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/20-documentation.md",
+      "anchor": "docs-status",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DOC-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/20-documentation.md",
+      "anchor": "docs-style",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DOC-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/20-documentation.md",
+      "anchor": "docs-style",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DOC-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/20-documentation.md",
+      "anchor": "docs-status",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DSH-01": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-scope",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-02": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-scope",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-03": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-layout",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-04": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-layout",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-05": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-layout",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-06": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-layout",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-07": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-layout",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-08": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-09": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-10": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-11": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-12": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-13": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-running",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-14": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-running",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-15": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-running",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-16": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-running",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-17": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-performance",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-18": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-security",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-19": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-security",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-20": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-testing",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-21": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-testing",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-22": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-running",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-23": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "DSH-24": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-scope",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DSH-25": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-layout",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DSH-26": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-data",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DSH-27": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-running",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DSH-28": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "dsh-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "DSK-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/rules.md",
+      "anchor": "desktop-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DSK-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/rules.md",
+      "anchor": "desktop-rules",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DSK-05": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/rules.md",
+      "anchor": "desktop-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DSK-07": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/rules.md",
+      "anchor": "desktop-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DSK-08": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/rules.md",
+      "anchor": "desktop-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "DSK-09": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/rules.md",
+      "anchor": "desktop-rules",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ENF-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/24-enforcement.md",
+      "anchor": "enforce",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ENF-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/24-enforcement.md",
+      "anchor": "enforce",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ENF-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/24-enforcement.md",
+      "anchor": "enforce",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ENG-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-01"
+      ]
+    },
+    "ENG-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-01"
+      ]
+    },
+    "ENG-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-02"
+      ]
+    },
+    "ENG-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-03"
+      ]
+    },
+    "ENG-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-versions",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-33"
+      ]
+    },
+    "ENG-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-versions",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-07",
+        "VND-08"
+      ]
+    },
+    "ENG-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-versions",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-06"
+      ]
+    },
+    "ENG-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-behavior",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-09"
+      ]
+    },
+    "ENG-15": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-behavior",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-13"
+      ]
+    },
+    "ENG-16": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-behavior",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-11"
+      ]
+    },
+    "ENG-17": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-behavior",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-12"
+      ]
+    },
+    "ENG-18": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-behavior",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VND-10"
+      ]
+    },
+    "ENG-19": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-behavior",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-20": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-faults",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-21": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-structure",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-22": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-structure",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-23": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-structure",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-24": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-structure",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-25": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-structure",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "ENG-26": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
+      "anchor": "eng-behavior",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VND-12"
+      ]
+    },
+    "EOL-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-policy",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-policy",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-policy",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-policy",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-notice",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-notice",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-retire",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-retire",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-retire",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "EOL-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-retire",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "ERR-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-classes",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-classes",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-classes",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-swallow",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-swallow",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-swallow",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-unknown",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-unknown",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-unknown",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-cleanup",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-cleanup",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-14": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-timeouts",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-16": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-timeouts",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-18": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-lifecycle",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-20": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-lifecycle",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-21": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-lifecycle",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "ERR-22": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-cleanup",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "FAST-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00d-fast-delivery.md",
+      "anchor": "fast-loops",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "FAST-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00d-fast-delivery.md",
+      "anchor": "fast-loops",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "FAST-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00d-fast-delivery.md",
+      "anchor": "fast-loops",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "FAST-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00d-fast-delivery.md",
+      "anchor": "fast-ai",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "FAST-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00d-fast-delivery.md",
+      "anchor": "fast-ai",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "FAST-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00d-fast-delivery.md",
+      "anchor": "fast-ai",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-tiers",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-tiers",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-tiers",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-exceptions",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-exceptions",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-exceptions",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-gov",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-gov",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/appendix/glossary.md",
+      "anchor": "glossary",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "G-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/00-purpose.md",
+      "anchor": "purpose-levels",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "GIT-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "GIT-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "GIT-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "GIT-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "GIT-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "GIT-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "GIT-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "GIT-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "I18N-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/10-i18n.md",
+      "anchor": "i18n",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "I18N-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/10-i18n.md",
+      "anchor": "i18n",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "I18N-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/10-i18n.md",
+      "anchor": "i18n",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "I18N-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/10-i18n.md",
+      "anchor": "i18n",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "I18N-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/10-i18n.md",
+      "anchor": "i18n",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "I18N-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/10-i18n.md",
+      "anchor": "i18n",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-safety",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-safety",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-safety",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-04": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-comm",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-05": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-comm",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-06": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-comm",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-08": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-comm",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-09": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-10": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-data",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-12": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-data",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-14": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-write",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-15": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-write",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-16": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-write",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-17": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-write",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-18": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-alarm",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-19": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-alarm",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-20": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-alarm",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-21": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-alarm",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-22": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-hmi",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-23": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-hmi",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-24": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-hmi",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-25": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-hmi",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-26": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-users",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-27": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-users",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-28": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-users",
+      "level": "MUST",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-29": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-hist",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-30": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-hist",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-31": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-hist",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-32": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-247",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-33": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-247",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-34": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-247",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-35": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-62443",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-36": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-62443",
+      "level": "MUST",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-37": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-62443",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-38": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-62443",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-39": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-deploy",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-40": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-deploy",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-41": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-deploy",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-42": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-deploy",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "IND-43": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-acceptance",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "IND-44": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-acceptance",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "IND-45": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-acceptance",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "IND-46": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-acceptance",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "IND-47": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "pb-acceptance",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "MIG-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/17-compatibility.md",
+      "anchor": "compat",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MIG-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/17-compatibility.md",
+      "anchor": "compat",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MIG-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/17-compatibility.md",
+      "anchor": "compat",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MIG-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/17-compatibility.md",
+      "anchor": "compat",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MIG-05": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/packaging.md",
+      "anchor": "packaging",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MIG-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/17-compatibility.md",
+      "anchor": "compat",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MIG-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/17-compatibility.md",
+      "anchor": "compat",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-01": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-02": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-03": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-04": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-05": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-06": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-07": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-08": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-09": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-10": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-11": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-12": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-14": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-15": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-16": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "MOB-17": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "MOB-18": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "pf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-owner",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-owner",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-monitor",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-monitor",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-monitor",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-monitor",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-incident",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-incident",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-incident",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-incident",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-incident",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-backup",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-backup",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-14": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-backup",
+      "level": "MUST",
+      "minTier": "L",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-15": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-backup",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-16": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-backup",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-17": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-expiry",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-18": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-expiry",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-19": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-expiry",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-20": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-capacity",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-21": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-change",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-22": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-change",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-23": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-change",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-24": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-change",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "OPS-25": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/28-operations.md",
+      "anchor": "ops-change",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "P-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-correct",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-correct",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-correct",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-correct",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-correct",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-simple",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-simple",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-simple",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-simple",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-overeng",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-overeng",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-14": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-truth",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-15": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-overeng",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-16": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-overeng",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-18": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-overeng",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-21": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-boundary",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-22": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-boundary",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-23": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-boundary",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-25": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-truth",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "P-26": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/01-principles.md",
+      "anchor": "principles-truth",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PERF-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/11-performance.md",
+      "anchor": "perf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PERF-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/11-performance.md",
+      "anchor": "perf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PERF-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/11-performance.md",
+      "anchor": "perf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PERF-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/11-performance.md",
+      "anchor": "perf",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PKG-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/packaging.md",
+      "anchor": "packaging",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PKG-04": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/packaging.md",
+      "anchor": "packaging",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PKG-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PKG-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/15-build-release.md",
+      "anchor": "build-release",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "PLN-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-plan",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "PRO-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-revision",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-01"
+      ]
+    },
+    "PRO-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-revision",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-01"
+      ]
+    },
+    "PRO-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-revision",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-revision",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-errors",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-03"
+      ]
+    },
+    "PRO-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-list",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-list",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-state",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-04"
+      ]
+    },
+    "PRO-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-state",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-state",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-04"
+      ]
+    },
+    "PRO-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-state",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-retry",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-retry",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-long",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-36"
+      ]
+    },
+    "PRO-15": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-long",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-36"
+      ]
+    },
+    "PRO-16": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-long",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-17": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-transport",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-18": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-transport",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-19": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-transport",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-20": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-transport",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-21": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-transport",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-22": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-retry",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-23": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-transport",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "PRO-24": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/01-protocol.md",
+      "anchor": "pro-revision",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-01"
+      ]
+    },
+    "Q-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-size",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-dup",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-dup",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-dup",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-design",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-design",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-design",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-tests",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-15": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-analysis",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-16": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-refactor",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-17": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-refactor",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "Q-18": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/04-quality.md",
+      "anchor": "quality-refactor",
+      "level": "SHOULD NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REQ-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-req",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REQ-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-req",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REQ-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-req",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "REV-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-rfc",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REV-02": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-rfc",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REV-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "评审者逐项检查",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REV-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "评审者逐项检查",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REV-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "评审者逐项检查",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REV-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "评审者逐项检查",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "REV-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "评审者逐项检查",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-scope",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-03": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-04": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-path",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-path",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-path",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-path",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-cmd",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-cmd",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-14": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "security-ipc",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-15": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "security-ipc",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-16": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "security-ipc",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-17": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "security-ipc",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-19": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-secrets",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-20": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-secrets",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-21": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-secrets",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-22": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-secrets",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-23": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-injection",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-24": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-injection",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-26": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "local-privilege",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-27": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-privilege",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-28": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-sdl",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-29": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-sdl",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-30": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-sdl",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-31": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-sdl",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-32": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-sdl",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-33": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-sdl",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-34": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-sdl",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "SEC-35": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-crypto",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-36": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-crypto",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-37": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-crypto",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-38": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-crypto",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-39": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-crypto",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-40": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-crypto",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-41": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-crypto",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-42": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-crypto",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-43": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-accounts",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SEC-44": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/06-security.md",
+      "anchor": "security-regulation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "SUP-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/29-support-retirement.md",
+      "anchor": "eol-support",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "TL-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-scope",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-scope",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-scope",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-34"
+      ]
+    },
+    "TL-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-scope",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-34"
+      ]
+    },
+    "TL-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-naming",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-07",
+        "MCP-08"
+      ]
+    },
+    "TL-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-naming",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-07"
+      ]
+    },
+    "TL-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-naming",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-08"
+      ]
+    },
+    "TL-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-naming",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-12",
+        "MCP-13"
+      ]
+    },
+    "TL-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-naming",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-12"
+      ]
+    },
+    "TL-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-description",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-09"
+      ]
+    },
+    "TL-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-description",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-09",
+        "MCP-38"
+      ]
+    },
+    "TL-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-description",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-10"
+      ]
+    },
+    "TL-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-description",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-05"
+      ]
+    },
+    "TL-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-11"
+      ]
+    },
+    "TL-15": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-input",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-11",
+        "MCP-12"
+      ]
+    },
+    "TL-16": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-input",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-13"
+      ]
+    },
+    "TL-17": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-14"
+      ]
+    },
+    "TL-18": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-19": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-input",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-15"
+      ]
+    },
+    "TL-20": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-output",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-16"
+      ]
+    },
+    "TL-21": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-output",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-16"
+      ]
+    },
+    "TL-22": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-output",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-23": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-output",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-24": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-output",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-25": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-size",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-29"
+      ]
+    },
+    "TL-26": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-size",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-14",
+        "MCP-30"
+      ]
+    },
+    "TL-27": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-size",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-28": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-size",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-31"
+      ]
+    },
+    "TL-29": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-19"
+      ]
+    },
+    "TL-30": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-19"
+      ]
+    },
+    "TL-31": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-20"
+      ]
+    },
+    "TL-32": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-21"
+      ]
+    },
+    "TL-33": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-34": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-35": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-batch",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-35"
+      ]
+    },
+    "TL-36": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-19",
+        "MCP-21"
+      ]
+    },
+    "TL-37": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-11"
+      ]
+    },
+    "TL-38": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-input",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "TL-39": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-19"
+      ]
+    },
+    "TL-40": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-size",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-14",
+        "MCP-30"
+      ]
+    },
+    "TL-41": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-naming",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-12"
+      ]
+    },
+    "TL-42": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-naming",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-07"
+      ]
+    },
+    "TL-43": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/02-tool-design.md",
+      "anchor": "tl-errors",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "MCP-20"
+      ]
+    },
+    "TST-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "TST-05": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "TST-06": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "TST-07": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "TST-08": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "TST-09": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "TST-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "TST-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "TST-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "TST-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "TST-14": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "TST-15": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "TST-16": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/12-testing.md",
+      "anchor": "testing-rules",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "UI-01": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-tokens",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "ui-layout",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-05": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "ui-layout",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-06": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "ui-layout",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-07": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "ui-layout",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-10": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-color",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-11": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-color",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-12": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "ui-color-values",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-13": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-color",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-15": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-icons",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-16": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "风险分级与确认",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-17": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "风险分级与确认",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-18": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "风险分级与确认",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-19": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "风险分级与确认",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-20": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "风险分级与确认",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-21": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "风险分级与确认",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-23": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "ui-desktop-nav",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-24": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-a11y",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-25": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "ui-desktop-nav",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-26": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-a11y",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-27": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-a11y",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-29": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-copy",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-31": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-copy",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-32": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-ai",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-34": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-ai",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-36": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "ui-desktop-test",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-37": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-test",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "UI-38": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "ui-test",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "UI-39": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/21-ui.md",
+      "anchor": "风险分级与确认",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VER-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-contract",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VER-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-contract",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-37"
+      ]
+    },
+    "VER-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-contract",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VER-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-contract",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VER-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-contract",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VER-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-tests",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VER-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-tests",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VER-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-tests",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-39"
+      ]
+    },
+    "VER-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-real",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VER-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-real",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-38"
+      ]
+    },
+    "VER-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-evals",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-41"
+      ]
+    },
+    "VER-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-evals",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-41"
+      ]
+    },
+    "VER-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-evals",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VER-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/05-verification.md",
+      "anchor": "ver-real",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-01": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-metrics",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-02": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-metrics",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-03": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-metrics",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-04": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-trace",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-05": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-trace",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-06": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-regression",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-07": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-regression",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-08": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-regression",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-09": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-10": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-isolation",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-11": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-12": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-isolation",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-13": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-pipeline",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-14": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-pipeline",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-15": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-pipeline",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-16": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-pipeline",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-17": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-recipe",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-18": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-recipe",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-19": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-recipe",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-20": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-21": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-22": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-23": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-24": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-models",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-25": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-models",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-26": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-models",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-27": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-pipeline",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-28": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-metrics",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-29": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-recipe",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-30": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-models",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "VIS-32": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-pipeline",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-33": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-trace",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-34": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-35": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-recipe",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-36": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-faults",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-37": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-isolation",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-38": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-isolation",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-39": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-pipeline",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-40": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-pipeline",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-41": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-models",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-42": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-recipe",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "VIS-43": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "vis-recipe",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    },
+    "WEB-01": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-front",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-02": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-front",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-03": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-front",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-04": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-front",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-05": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-front",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-06": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-front",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-07": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-front",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-08": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-front",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-09": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-api",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-10": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-api",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-11": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-api",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-12": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-api",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-13": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-api",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-14": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-api",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-16": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-sec",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-17": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-sec",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-18": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-sec",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-19": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-sec",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-20": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-sec",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-21": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-sec",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-23": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-24": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-data",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-25": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-26": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-data",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-27": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-ops",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-28": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-ops",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-30": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-ops",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-31": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-ops",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WEB-32": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "pe-ops",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WIN-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "windows-paths",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WIN-06": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "windows-files",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WIN-07": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "windows-av",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WIN-10": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "windows-encoding",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WIN-12": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/18-process-review-git.md",
+      "anchor": "review-git",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WIN-13": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "windows-process",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WIN-14": {
+      "skill": "general-engineering-standard",
+      "file": "skills/general-engineering-standard/references/05-errors.md",
+      "anchor": "errors-lifecycle",
+      "level": "MUST NOT",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WIN-15": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "windows-process",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": []
+    },
+    "WS-01": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-class",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-22"
+      ]
+    },
+    "WS-02": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-class",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-22"
+      ]
+    },
+    "WS-03": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-class",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-04": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-preview",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-23"
+      ]
+    },
+    "WS-05": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-preview",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-23"
+      ]
+    },
+    "WS-06": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-preview",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-24"
+      ]
+    },
+    "WS-07": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-25"
+      ]
+    },
+    "WS-08": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-09": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-10": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-11": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-25"
+      ]
+    },
+    "WS-12": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-25"
+      ]
+    },
+    "WS-13": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-26"
+      ]
+    },
+    "WS-14": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-15": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-16": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-17": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-execution",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-18"
+      ]
+    },
+    "WS-18": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-execution",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-19": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-execution",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-20": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-execution",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "MCP-18"
+      ]
+    },
+    "WS-21": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-unknown",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-22": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-unknown",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-23": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-unknown",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-24": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-unknown",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-25": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-unknown",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-26": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-audit",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-27": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-audit",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-28": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-29": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-30": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-31": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-32": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-33": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-34": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-input",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-35": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-input",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-36": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-37": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-38": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-39": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-40": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MAY",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-41": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-unknown",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-42": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-execution",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-43": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-audit",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": []
+    },
+    "WS-44": {
+      "skill": "mcp-server-standard",
+      "file": "skills/mcp-server-standard/references/03-write-safety.md",
+      "anchor": "ws-approval",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": []
+    }
+  }
+}

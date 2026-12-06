@@ -74,6 +74,8 @@ class CheckStandardsTests(unittest.TestCase):
     def test_expand_ranges_reads_both_forms(self):
         self.assertEqual(cs.expand_ranges("SEC-03–05"), {"SEC-03", "SEC-04", "SEC-05"})
         self.assertEqual(cs.expand_ranges("P-12–P-14"), {"P-12", "P-13", "P-14"})
+        self.assertEqual(cs.expand_ranges("GEN-SEC-03–05"), {"GEN-SEC-03", "GEN-SEC-04", "GEN-SEC-05"})
+        self.assertEqual(cs.expand_ranges("GEN-SEC-03–GEN-SEC-05"), {"GEN-SEC-03", "GEN-SEC-04", "GEN-SEC-05"})
 
     def test_must_missing_from_section_24_is_reported(self):
         self.write(f"{cs.GENERAL}/references/24-enforcement.md", "| 机制 | AB-01–02 |\n")
@@ -215,6 +217,71 @@ class CheckStandardsTests(unittest.TestCase):
         problems = cs.check_versions(self.root)
         self.assertEqual(len(problems), 1)
         self.assertIn("版本 2.1", problems[0])
+
+    def test_namespaced_rule_requires_matching_skill_and_inline_anchor(self):
+        self.write(
+            f"{cs.GENERAL}/references/a.md",
+            '- <a id="GEN-CODE-01"></a>**MUST** `GEN-CODE-01` [S+] 规则。\n  - 理由 · 原因。\n'
+            "- **SHOULD** `GEN-CODE-02` 缺锚点。\n"
+            '- <a id="MCP-PRO-01"></a>**MAY** `MCP-PRO-01` 错放技能目录。\n',
+        )
+        problems = cs.check_rules(self.rules())
+        self.assertEqual(len(problems), 2)
+        self.assertIn("GEN-CODE-02 lacks explicit anchor", problems[0])
+        self.assertIn("MCP-PRO-01 is in general-engineering-standard and must use prefix GEN-", problems[1])
+
+    def test_duplicate_anchor_is_reported(self):
+        self.write("a.md", '<a id="dup"></a>\n<a id="dup"></a>\n')
+        problems = cs.check_links(self.root)
+        self.assertEqual(len(problems), 1)
+        self.assertIn('duplicate anchor id="dup"', problems[0])
+
+    def test_skill_line_budget_and_inline_rule_are_enforced(self):
+        self.write_all_skills()
+        over = "## 最小清单\n\n1. **甲**（AB-01）。\n" + "\n" * 260
+        self.write_skill("web-app-standard", over)
+        self.write_skill("mobile-app-standard", "## 最小清单\n\n1. **甲**（AB-01）。\n\n- **MAY** `MOB-UI-01` 不该在 SKILL.md。\n")
+        problems = cs.check_skills(self.root)
+        self.assertTrue(any("over the 250-line budget" in p for p in problems))
+        self.assertTrue(any("defines rules directly" in p for p in problems))
+
+    def test_rule_index_roundtrip_and_retired_reference_detection(self):
+        self.write(f"{cs.GENERAL}/references/00-purpose.md", "（当前 4.0，2026-12-06）\n")
+        self.write(
+            f"{cs.GENERAL}/references/a.md",
+            '# <a id="sec"></a>节\n\n- <a id="GEN-SEC-01"></a>**MUST** `GEN-SEC-01` [S+] 甲。\n  - 理由 · 乙。\n'
+            '- <a id="GEN-SEC-02"></a>**SHOULD** `GEN-SEC-02` [L] 丙。\n',
+        )
+        data = cs.write_rule_index(self.root)
+        self.assertEqual(data["standardVersion"], "4.0")
+        self.assertEqual(data["rules"]["GEN-SEC-01"]["minTier"], "S")
+        self.assertEqual(data["rules"]["GEN-SEC-02"]["minTier"], "L")
+        self.assertEqual(cs.check_rule_index(self.root, self.rules()), [])
+
+        # Record legacy replacement and deprecated rule, then verify retired id detection.
+        data["rules"]["GEN-SEC-01"]["replaces"] = ["SEC-01"]
+        data["rules"]["GEN-SEC-99"] = {
+            "skill": "general-engineering-standard",
+            "file": None,
+            "anchor": None,
+            "level": None,
+            "minTier": None,
+            "since": "4.0",
+            "replaces": [],
+            "deprecated": True,
+            "replacedBy": ["GEN-SEC-01"],
+        }
+        import json
+        self.write(cs.RULE_INDEX_PATH, json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+        self.assertEqual(cs.check_rule_index(self.root, self.rules()), [])
+
+        self.write(f"{cs.GENERAL}/references/b.md", "误引旧编号 SEC-01、废弃编号 GEN-SEC-99 与不存在编号 GEN-FAKE-01。\n")
+        self.write("MIGRATION-v4.md", "迁移表允许写旧编号 SEC-01 与 GEN-SEC-99。\n")
+        ref_problems = cs.check_references(self.root, self.rules())
+        self.assertEqual(len(ref_problems), 3)
+        self.assertTrue(any("GEN-FAKE-01, which is not defined" in p for p in ref_problems))
+        self.assertTrue(any("GEN-SEC-99, which was replaced or deprecated" in p for p in ref_problems))
+        self.assertTrue(any("SEC-01, which was replaced or deprecated" in p for p in ref_problems))
 
 
 if __name__ == "__main__":
