@@ -1,6 +1,6 @@
 # 任务 \<ID\>：<标题>
 
-> 模板：[通用规范 T.4](../references/appendix/t-templates.md#tpl-task)；用法见 [19.2](../references/19-ai.md#ai-spec) 和 [FAST-04](../references/00d-fast-delivery.md#fast-ai)。复制后删去尖括号中的提示和本段。
+> 模板：[通用规范 T.4](../references/appendix/t-templates.md#tpl-task)；用法见 [19.2](../references/19-ai.md#ai-spec) 和 [GEN-FAST-04](../references/00d-fast-delivery.md#fast-ai)。复制后删去尖括号中的提示和本段。
 
 ## 目标
 
@@ -36,7 +36,7 @@
 
 ## 约束
 
-测试不等真实时间 >1 s；零新增警告；热路径附前后计时；不改范围外文件
+测试不等真实时间 >1 s；零新增警告；热路径附前后计时；不改范围外文件；严禁修改门禁脚本与棘轮基线（GEN-AI-04、GEN-ENF-04）；大规模目录搬迁拆为纯 git mv 与纯接线两步提交（GEN-QUAL-19）
 
 ## 验证命令
 

@@ -1,6 +1,6 @@
 ---
 type: regex
-pattern: 'G-06'
+pattern: 'GEN-GOV-06'
 target: last_message
 arm: with-only
 ---

@@ -1,6 +1,6 @@
 # <a id="glossary"></a>附录：术语表
 
-- **SHOULD** `G-11` 一个概念一个词，在代码、界面和文档中一致。每个项目复制本表到 `docs/standards/glossary.md`，再补充自己的领域术语。
+- <a id="GEN-GOV-11"></a>**SHOULD** `GEN-GOV-11` 一个概念一个词，在代码、界面和文档中一致。每个项目复制本表到 `docs/standards/glossary.md`，再补充自己的领域术语。
 
 | 中文 | English | 代码中 | 说明与避免的说法 |
 |---|---|---|---|

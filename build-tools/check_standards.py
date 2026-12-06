@@ -55,8 +55,8 @@ HISTORY_FILES = {
     f"{GENERAL}/references/appendix/changelog.md",
     "skills/mcp-server-standard/references/handbook-mapping.md",
 }
-# Looks like a rule id but is not one: the elliptic curve name.
-NOT_RULE_IDS = {"P-256"}
+# Looks like a rule id but is not one (standard algorithm/curve/encoding names).
+NOT_RULE_IDS = {"P-256", "P-384", "SHA-1", "SHA-256", "SHA-384", "SHA-512", "AES-128", "AES-256", "UTF-8", "UTF-16"}
 
 # Checklists kept in the standard and copied into a template.
 RELEASE_TEMPLATE = f"{GENERAL}/assets/release-checklist.md"
@@ -384,7 +384,7 @@ def general_minimum_ids(root):
         if line.startswith("#"):
             break
         if re.match(r"\d+\. ", line):
-            ids.update(ID_RE.findall(line))
+            ids.update(x for x in ID_RE.findall(line) if x not in NOT_RULE_IDS)
     return ids
 
 
@@ -409,14 +409,14 @@ def check_minimum_lists(root, rules):
             if len(items) != 20:
                 problems.append(f"{rel}: the minimum list has {len(items)} items, and section 0.2 relies on 20")
             for line in items:
-                for rule_id in ID_RE.findall(line):
+                for rule_id in (x for x in ID_RE.findall(line) if x not in NOT_RULE_IDS):
                     if not levels.get(rule_id, "").startswith("MUST"):
                         problems.append(f"{rel}: the minimum list cites {rule_id}, which is not a MUST")
             continue
         if not items:
             problems.append(f"{rel}: the minimum list is empty")
         for line in items:
-            cited = ID_RE.findall(line)
+            cited = [x for x in ID_RE.findall(line) if x not in NOT_RULE_IDS]
             if not cited:
                 problems.append(f"{rel}: this minimum list item cites no rule: {line}")
             for rule_id in cited:

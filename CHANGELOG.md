@@ -4,6 +4,10 @@ All notable changes to this repository are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+## [4.0] - 2026-12-06
+
+Major evolution incorporating production feedback from heavy industrial engineering software and multi-agent workflows. Introduces permanent namespaced rule IDs (`GEN-*`, `MCP-*`, `DSK-*`, `HMI-*`, `VIS-*`, `DSH-*`, `WEB-*`, `MOB-*`) with inline HTML anchors and a machine-verified `manifest/rule-index.json`, recalibrates `S / M / L` tiers with hybrid component tiering (`GEN-GOV-14`) to eliminate MUST inflation, and establishes multi-agent separation of powers, anti-loosening ratchets (`GEN-ENF-04`), and two-commit directory migration equivalence (`GEN-QUAL-19`). See `MIGRATION-v4.md` (added in Batch 4) for full `v1.1` / `v2.x` / `v3.0` → `v4.0` mappings.
+
 ## [3.0] - 2026-11-05
 
 `general-engineering-standard`, `hmi-standard`, `desktop-app-standard`, `web-app-standard` and `mobile-app-standard` are 3.0; `mcp-server-standard`, `machine-vision-standard` and `dashboard-standard` are drafts at 0.2. The version is major for two reasons: section 0.2 narrows two MUST rules for small tools, listed under Changed, and every file moved. No rule was added or removed, and no rule entry changed its id, text or level.

@@ -22,7 +22,7 @@
 
 ## <a id="windows-crlf"></a>9.5 换行策略
 
-规则见 [`WIN-12`](../../general-engineering-standard/references/18-process-review-git.md#review-git)。
+规则见 [`GEN-GIT-09`](../../general-engineering-standard/references/18-process-review-git.md#review-git)。
 
 ## <a id="windows-process"></a>9.6 进程树与作业对象
 
@@ -33,7 +33,7 @@
 
 ## <a id="windows-env"></a>9.7 环境变量与 PATH
 
-规则见 [`CFG-06`](../../general-engineering-standard/references/08-configuration.md#config) 和 [`AI-12`](../../general-engineering-standard/references/19-ai.md#ai-machine)。
+规则见 [`GEN-CFG-06`](../../general-engineering-standard/references/08-configuration.md#config) 和 [`GEN-AI-12`](../../general-engineering-standard/references/19-ai.md#ai-machine)。
 
 ---
 

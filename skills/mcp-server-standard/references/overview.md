@@ -1,6 +1,6 @@
 # 工程软件 MCP 开发规范
 
-状态：**草稿 0.2**。还没有用项目从零验证过。草稿阶段级别还可能调整，不按 [G-07](../../general-engineering-standard/references/00-purpose.md#purpose-gov) 升主版本。
+状态：**草稿 0.2**。还没有用项目从零验证过。草稿阶段级别还可能调整，不按 [GEN-GOV-07](../../general-engineering-standard/references/00-purpose.md#purpose-gov) 升主版本。
 
 本规范写给开发 MCP 服务的人和 AI 编码代理。检验标准有两条：模型第一次看到工具就能用对；模型出错时，真实工程不会被写坏。
 
@@ -44,7 +44,7 @@
 
 [通用规范](../../general-engineering-standard/references/contents.md)仍然适用，包括代码规范、注释、易读易维护、错误处理、依赖、测试和 Git。本机运行的服务还要采用[桌面与本机软件](../../desktop-app-standard/references/rules.md)中的本机软件、Windows、打包和诊断规则。
 
-本规范取代工程开发规范 1.1 的领域 A（MCP 服务）和领域 C（工程软件自动化）。不做 MCP、但要经厂商 API 驱动工程软件的工具，也按[工程软件适配层](04-engineering-adapters.md)。本规范和通用规范或 `desktop-app-standard` 不一致时，以本规范为准。下面这些是明确的例外：`WS-29` 与 `SEC-07`，`WS-33` 与 `SEC-12`，`WS-15`、`WS-16` 与 `P-04`、`SEC-03`，`ENG-15` 与 `P-01`，`WS-34` 与 `SEC-14`，`PRO-18` 与 `SEC-17`，`PRO-19` 与 `SEC-16`，`WS-25`、`PRO-13` 与 `ERR-16`。服务把项目内容作为工具结果返回给用户配置的客户端时，不受 `AI-18`、`AI-21` 约束（[19.5](../../general-engineering-standard/references/19-ai.md#ai-data)），用户文档写明工具结果会经客户端发给所配置的模型。服务带 WPF 审批窗口时，再加[桌面应用](../../desktop-app-standard/references/rules.md)和[桌面界面](../../desktop-app-standard/references/ui.md)。规则对应关系和每处变化见[对照表](handbook-mapping.md)。
+本规范取代工程开发规范 1.1 的领域 A（MCP 服务）和领域 C（工程软件自动化）。不做 MCP、但要经厂商 API 驱动工程软件的工具，也按[工程软件适配层](04-engineering-adapters.md)。本规范和通用规范或 `desktop-app-standard` 不一致时，以本规范为准。下面这些是明确的例外：`WS-29` 与 `GEN-SEC-07`，`WS-33` 与 `GEN-SEC-12`，`WS-15`、`WS-16` 与 `GEN-PRIN-04`、`GEN-SEC-03`，`ENG-15` 与 `GEN-PRIN-01`，`WS-34` 与 `SEC-14`，`PRO-18` 与 `SEC-17`，`PRO-19` 与 `SEC-16`，`WS-25`、`PRO-13` 与 `GEN-ERR-16`。服务把项目内容作为工具结果返回给用户配置的客户端时，不受 `GEN-AI-18`、`GEN-AI-21` 约束（[19.5](../../general-engineering-standard/references/19-ai.md#ai-data)），用户文档写明工具结果会经客户端发给所配置的模型。服务带 WPF 审批窗口时，再加[桌面应用](../../desktop-app-standard/references/rules.md)和[桌面界面](../../desktop-app-standard/references/ui.md)。规则对应关系和每处变化见[对照表](handbook-mapping.md)。
 
 
 ## 项目怎么采用
