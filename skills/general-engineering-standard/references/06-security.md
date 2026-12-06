@@ -76,7 +76,7 @@
 
 ## <a id="security-supply"></a>6.11 交付物完整性
 
-校验和、SBOM 和来源证明见 [14.1](14-dependencies.md#deps-integrity)；签名见 [`DSK-08`](../../desktop-app-standard/references/rules.md#pd)。
+校验和、SBOM 和来源证明见 [14.1](14-dependencies.md#deps-integrity)；签名见 [`DSK-PKG-03`](../../desktop-app-standard/references/rules.md#pd)。
 
 ## <a id="security-crypto"></a>6.12 密码学
 
@@ -88,7 +88,7 @@
   - 理由 · 这些算法已经能被攻破，不带认证的加密还能被篡改。
 - <a id="GEN-SEC-37"></a>**MUST** `GEN-SEC-37` 用户登录本产品的口令只存加盐的慢哈希（优先 Argon2id，其次 scrypt；bcrypt 只用于已有系统，PBKDF2 用于要求 FIPS 的场合；参数按 OWASP 当前建议），不存明文，也不用可逆加密。代为登录其他系统的凭据按 `GEN-SEC-19`。
   - 理由 · 数据库泄露时，普通哈希很快就能被破解，而且用户常在别处用同一个口令。
-- <a id="GEN-SEC-38"></a>**MUST** `GEN-SEC-38` 跨网络传输凭据、个人数据和客户数据时用 TLS 1.2 及以上（能用 1.3 时优先）或同等的安全通道（SSH、VPN、OPC UA SignAndEncrypt）；校验证书和主机名，或按人配置的信任列表、证书指纹校验；发布版没有跳过校验的开关。下列情况除外，作为剩余风险写入威胁模型（没有威胁模型时写入 README）：本机回环；局域网或私有网络上的本机软件 HTTP（`SEC-15`、`MCP-PRO-23`）；本身没有加密的设备协议（如 Modbus TCP），只在隔离网段使用；我们运行的服务在同一私有网络内部的流量。
+- <a id="GEN-SEC-38"></a>**MUST** `GEN-SEC-38` 跨网络传输凭据、个人数据和客户数据时用 TLS 1.2 及以上（能用 1.3 时优先）或同等的安全通道（SSH、VPN、OPC UA SignAndEncrypt）；校验证书和主机名，或按人配置的信任列表、证书指纹校验；发布版没有跳过校验的开关。下列情况除外，作为剩余风险写入威胁模型（没有威胁模型时写入 README）：本机回环；局域网或私有网络上的本机软件 HTTP（`DSK-IPC-02`、`MCP-PRO-23`）；本身没有加密的设备协议（如 Modbus TCP），只在隔离网段使用；我们运行的服务在同一私有网络内部的流量。
   - 理由 · 明文或不校验证书时，同一网络上的人能读到或改掉内容。
 - <a id="GEN-SEC-39"></a>**MUST** `GEN-SEC-39` 令牌、会话标识、随机生成的 nonce 和密钥用密码学安全的随机数生成，不用普通随机数；比较密钥、令牌和签名用恒定时间比较（时间不随内容变化，如 `CryptographicOperations.FixedTimeEquals`、`hmac.compare_digest`、`crypto.timingSafeEqual`），不用 `==`。
   - 理由 · 普通随机数可以被预测，逐字节比较可以被计时攻击。

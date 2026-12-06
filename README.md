@@ -23,8 +23,8 @@ claude plugin install engineering-standards@asckye-standards
 | 所有项目 | [general-engineering-standard](skills/general-engineering-standard/SKILL.md) | | [目录](skills/general-engineering-standard/references/contents.md) | 4.0 |
 | MCP 服务 | [mcp-server-standard](skills/mcp-server-standard/SKILL.md) | 桌面的本机部分 | [概述](skills/mcp-server-standard/references/overview.md) | 4.0 |
 | 上位机 | [hmi-standard](skills/hmi-standard/SKILL.md) | 桌面 | [规则](skills/hmi-standard/references/rules.md) | 4.0 |
-| 视觉 | [machine-vision-standard](skills/machine-vision-standard/SKILL.md) | 桌面，连 PLC 或供操作员操作时加上位机 | [规则](skills/machine-vision-standard/references/rules.md) | 草稿 0.2 |
-| 大屏 | [dashboard-standard](skills/dashboard-standard/SKILL.md) | Web 或桌面 | [规则](skills/dashboard-standard/references/rules.md) | 草稿 0.2 |
+| 视觉 | [machine-vision-standard](skills/machine-vision-standard/SKILL.md) | 桌面，连 PLC 或供操作员操作时加上位机 | [规则](skills/machine-vision-standard/references/rules.md) | 草稿 0.3 |
+| 大屏 | [dashboard-standard](skills/dashboard-standard/SKILL.md) | Web 或桌面 | [规则](skills/dashboard-standard/references/rules.md) | 草稿 0.3 |
 | 桌面应用 | [desktop-app-standard](skills/desktop-app-standard/SKILL.md) | | [规则](skills/desktop-app-standard/references/rules.md) | 4.0 |
 | Web | [web-app-standard](skills/web-app-standard/SKILL.md) | | [规则](skills/web-app-standard/references/rules.md) | 4.0 |
 | 移动 App | [mobile-app-standard](skills/mobile-app-standard/SKILL.md) | | [规则](skills/mobile-app-standard/references/rules.md) | 4.0 |

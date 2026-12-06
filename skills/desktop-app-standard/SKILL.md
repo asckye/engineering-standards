@@ -1,6 +1,6 @@
 ---
 name: desktop-app-standard
-description: "Rules for desktop apps and other software that runs on a user's or site machine: MVVM and the UI thread, local data and backups, local HTTP and named pipes, per-user install, signed updates and rollback, uninstall, crash logs and diagnostic bundles, Windows paths, file locks, job objects and encoding. Use this skill whenever you build or change a WPF, WinUI, Electron, .NET MAUI or other desktop app, an installer or updater, a local service, or a tool shipped to run on other people's machines, including 桌面应用、本机软件、安装包、自动更新、上位机界面. Use it together with general-engineering-standard."
+description: "Rules (DSK-* permanent ids) for desktop apps, engineering workbenches, and local software: MVVM and UI thread safety, Human-in-the-Loop guardrails (500ms input shield, Enter never approves, protocol-isolated AI channel), cross-target .NET Framework 4.8 (NLS) and modern .NET (ICU) ordinal determinism and STA/MTA COM thread affinity, testable WCAG 2.2 AA (static token contrast matrix and UIA AutomationProperties.Name assertions), protected local Named Pipes and HTTP, backups, per-user install, signed auto-updates, and offline diagnostics. Use together with general-engineering-standard."
 license: CC-BY-4.0
 compatibility: "Use together with general-engineering-standard."
 metadata:
@@ -9,41 +9,38 @@ metadata:
 
 # 桌面与本机软件规范
 
-规则全文在 `references/`。MCP 服务、上位机和视觉软件也用其中的本机软件、Windows、打包和诊断部分。
+规则全文在 `references/`，均采用 `DSK-<域>-nn` 永久编号。本机运行的 MCP 服务、工程工作台、上位机和视觉软件同样采用本规范的本机通信、Windows 平台、双目标运行时、打包与诊断规则。
 
-级别的含义、例外和评审做法见 `general-engineering-standard`。这里的规则比通用规范更具体，冲突时以这里为准，但除了 `references/` 里明确写明的例外，这里不放宽别处的 MUST。在设计、评审和报告里写规则编号，让人能查到原文。MUST 做不到时不要悄悄跳过，告诉维护者。
+级别的含义、混合定级（`GEN-GOV-14`）与五级冲突裁决栈（`GEN-GOV-13`）见 `general-engineering-standard`。
 
 ## 最小清单
 
-开工时先看这几条，它们防的是这类项目最严重的问题。这份清单只是入口，不改变任何规则的级别，其余规则照常适用。
+开工时先核对这 12 条红线（清单仅作导航入口，其余适用规则照常生效）：
 
-1. **界面不卡**：界面线程不做 IO、不阻塞等待，长操作显示进度并可取消（DSK-02）。
-2. **用户的文件不丢**：覆盖或删除前先备份并核对副本；改用户的配置文件前先展示内容（DAT-02、DAT-03）。
-3. **数据不离开这台电脑**：没有人明确同意，日志、崩溃转储和使用统计都不上传（DAT-06、DIAG-01）。
-4. **本机服务不外露**：HTTP 默认只听 `127.0.0.1`，请求带密钥，校验 `Origin` 和 `Host`（SEC-15、SEC-16、SEC-17）。
-5. **本机管道只给当前用户**：拒绝远程客户端，核对对方身份（SEC-14）。
-6. **密钥放受保护的存储**：不写进明文配置（GEN-SEC-19）。
-7. **更新安全**：更新器核对发布者签名和哈希，失败自动回滚，不动用户数据（MIG-05）。
-8. **卸载不删数据**：卸载保留用户数据并说明位置，删除数据要单独确认（PKG-04）。
-9. **进程不乱来**：启动的子进程放进作业对象，只结束自己启动的进程（WIN-13、GEN-ERR-23）。
-10. **崩溃有线索**：未处理异常写日志并给出诊断编号（DIAG-04）。
-11. **键盘和对比度达标**：全部功能可用键盘完成，对比度达标，不只靠颜色传达信息（GEN-UI-10、GEN-UI-13、GEN-UI-24）。
-12. **用 Electron 时**：开启隔离和沙箱，不加载远程内容执行代码（DSK-09）。
+1. **界面与 COM 单元线程不卡死、不错位**：UI 线程不做 IO、严禁 `.Result`/`.Wait()` 同步阻塞；厂商 STA/MTA COM 对象严格在专用单元线程调用与释放，严禁用 `Task.Run` 抛入线程池（DSK-APP-02、DSK-DOTNET-02）。
+2. **双目标 `.NET` 字符串与文化确定性**：跨 `.NET Framework 4.8`（NLS）与现代 `.NET`（ICU）时，标识符、路径与哈希键强制显式 `StringComparison.Ordinal*`，机器格式化强制 `CultureInfo.InvariantCulture`（DSK-DOTNET-01）。
+3. **人机共驾防误触**：AI 切页或弹窗后 500 ms 内屏蔽批准/执行按钮，近 1.5 s 有人工键鼠输入时拒绝 AI 抢占；`Enter` 永不触发批准，无“全部批准”，AI 控制通道与审批物理隔离（DSK-HITL-01、DSK-HITL-02、DSK-HITL-03、DSK-UI-25）。
+4. **无障碍可机器断言**：自动化测试静态核对色板对比度（正文 ≥ 4.5:1，图形/边框 ≥ 3:1）与零硬编码颜色，递归断言 UIA `AutomationProperties.Name` 非空且非 CLR 类型名（GEN-UI-10、GEN-UI-13、GEN-UI-24、DSK-UI-04、DSK-UI-08）。
+5. **覆盖用户文件前先备份**：覆盖或删除用户数据前先复制到带时间戳目录并校验副本；改写客户端配置前先展示差异并备份（DSK-DAT-02、DSK-DAT-03）。
+6. **数据默认不出本机**：未经用户明确同意，日志、崩溃转储与统计一律不自动上传（DSK-DAT-06、DSK-DIAG-01）。
+7. **本机管道防冒充**：命名管道启用当前用户受保护 DACL + 双向 SID 核验，控制与审批管道额外核验对端可执行映像路径（DSK-IPC-01）。
+8. **本机 HTTP 防暴露与防重绑定**：HTTP 默认关闭，开启时禁 `0.0.0.0`/公网地址，强制校验 `Host` 与 `Origin` 头（DSK-IPC-02、DSK-IPC-04）。
+9. **凭据进系统受保护存储**：采用 DPAPI CurrentUser、凭据管理器或 Keychain，绝不写明文配置文件（GEN-SEC-19）。
+10. **自动更新验签与可回滚**：内置自动更新器强制校验离线私钥签名与哈希，失败自动回滚且不动用户数据；卸载保留用户数据（DSK-UPD-01、DSK-PKG-04）。
+11. **子进程归入作业对象**：自启子进程绑定 Windows Job Object 防孤儿残留，只结束校验过路径的自启进程，辅助进程关闭 WER 弹窗（DSK-WIN-13、GEN-ERR-23、DSK-WIN-15）。
+12. **崩溃留诊断线索与 Electron 隔离**：未处理异常写日志并生成诊断编号；Electron 开启 `contextIsolation` 与 `sandbox` 并禁远程代码执行（DSK-DIAG-04、DSK-APP-09）。
 
 ## 按任务读规则
 
-只读和当前任务有关的部分。
-
 | 正在做 | 读 |
 |---|---|
-| 架构、界面线程、MVVM | [桌面应用的规则](references/rules.md#desktop-rules) |
-| 界面：窗口、字体、颜色、键盘、界面测试 | [桌面界面](references/ui.md)，以及通用规范第 21 节 |
-| 本机管道和 HTTP | [6.6](references/local-software.md#security-ipc) |
-| 用户数据、备份、权限、数据目录 | [本机运行的软件](references/local-software.md) |
-| 路径、文件锁、杀毒软件、编码、进程、PATH | [Windows 平台](references/windows.md) |
-| 安装、更新、卸载 | [打包与安装](references/packaging.md) |
-| 崩溃、日志、诊断包 | [诊断与支持](references/diagnostics.md) |
-| 发布前 | [桌面发布清单](references/rules.md#pd-checklist) |
+| MVVM 架构、UI 线程、单实例、代码签名说明、Electron 安全 | [桌面应用的规则](references/rules.md#desktop-rules) |
+| 设计 Token、人机共驾 500 ms 防误触红线、可自动化测试的 WCAG 2.2 AA | [桌面界面与人机共驾](references/ui.md)，以及通用规范第 21 节 |
+| 本机命名管道 DACL/SID 核验、局域网 HTTP 边界、本地文件备份 | [本机运行的软件](references/local-software.md) |
+| Windows 长路径、杀毒锁、作业对象、`net48` + 现代 `.NET` 双目标与 COM 亲和 | [Windows 与 .NET 平台](references/windows.md) |
+| 按用户安装、自动更新验签回滚、安全卸载 | [打包与安装](references/packaging.md) |
+| 离线崩溃记录、去敏诊断包导出、`doctor` 自检 | [诊断与支持](references/diagnostics.md) |
+| 发布前核对 | [桌面发布清单](references/rules.md#pd-checklist) |
 
 ---
 

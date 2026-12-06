@@ -2,410 +2,805 @@
   "schemaVersion": 1,
   "standardVersion": "4.0",
   "rules": {
-    "CFG-04": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "local-dirs",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DAT-02": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "local-files",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DAT-03": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "local-files",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DAT-05": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "local-files",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DAT-06": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "local-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DIAG-01": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/diagnostics.md",
-      "anchor": "diag",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DIAG-02": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/diagnostics.md",
-      "anchor": "diag",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DIAG-03": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/diagnostics.md",
-      "anchor": "diag",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DIAG-04": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/diagnostics.md",
-      "anchor": "diag",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DIAG-05": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/diagnostics.md",
-      "anchor": "diag",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DIAG-06": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/diagnostics.md",
-      "anchor": "diag",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DSH-01": {
+    "DSH-DATA-01": {
       "skill": "dashboard-standard",
       "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-scope",
+      "anchor": "DSH-DATA-01",
       "level": "MUST",
       "minTier": "M",
       "since": "2.0",
-      "replaces": []
+      "replaces": [
+        "DSH-08"
+      ]
     },
-    "DSH-02": {
+    "DSH-DATA-02": {
       "skill": "dashboard-standard",
       "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-scope",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-03": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-layout",
+      "anchor": "DSH-DATA-02",
       "level": "MUST",
       "minTier": "M",
       "since": "2.0",
-      "replaces": []
+      "replaces": [
+        "DSH-09"
+      ]
     },
-    "DSH-04": {
+    "DSH-DATA-03": {
       "skill": "dashboard-standard",
       "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-layout",
+      "anchor": "DSH-DATA-03",
       "level": "MUST",
       "minTier": "M",
       "since": "2.0",
-      "replaces": []
+      "replaces": [
+        "DSH-10"
+      ]
     },
-    "DSH-05": {
+    "DSH-DATA-04": {
       "skill": "dashboard-standard",
       "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-layout",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-06": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-layout",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-07": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-layout",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-08": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-09": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-10": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-11": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-12": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-13": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-running",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-14": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-running",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-15": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-running",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-16": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-running",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-17": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-performance",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-18": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-security",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-19": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-security",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-20": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-testing",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-21": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-testing",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-22": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-running",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-23": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "DSH-24": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-scope",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "DSH-25": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-layout",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "DSH-26": {
-      "skill": "dashboard-standard",
-      "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-data",
+      "anchor": "DSH-DATA-04",
       "level": "SHOULD",
       "minTier": "M",
       "since": "2.1",
-      "replaces": []
+      "replaces": [
+        "DSH-26"
+      ]
     },
-    "DSH-27": {
+    "DSH-DATA-05": {
       "skill": "dashboard-standard",
       "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-running",
+      "anchor": "DSH-DATA-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-11"
+      ]
+    },
+    "DSH-DATA-06": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-DATA-06",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-23"
+      ]
+    },
+    "DSH-DATA-07": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-DATA-07",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-12"
+      ]
+    },
+    "DSH-DATA-08": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-DATA-08",
       "level": "MUST",
       "minTier": "M",
       "since": "2.1",
-      "replaces": []
+      "replaces": [
+        "DSH-28"
+      ]
     },
-    "DSH-28": {
+    "DSH-LAY-01": {
       "skill": "dashboard-standard",
       "file": "skills/dashboard-standard/references/rules.md",
-      "anchor": "dsh-data",
+      "anchor": "DSH-LAY-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-03"
+      ]
+    },
+    "DSH-LAY-02": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-LAY-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-04"
+      ]
+    },
+    "DSH-LAY-03": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-LAY-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-05"
+      ]
+    },
+    "DSH-LAY-04": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-LAY-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-06"
+      ]
+    },
+    "DSH-LAY-05": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-LAY-05",
       "level": "MUST",
       "minTier": "M",
       "since": "2.1",
-      "replaces": []
+      "replaces": [
+        "DSH-25"
+      ]
     },
-    "DSK-01": {
+    "DSH-LAY-06": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-LAY-06",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-07"
+      ]
+    },
+    "DSH-OPS-01": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-OPS-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-13"
+      ]
+    },
+    "DSH-OPS-02": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-OPS-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-14"
+      ]
+    },
+    "DSH-OPS-03": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-OPS-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-15"
+      ]
+    },
+    "DSH-OPS-04": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-OPS-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-22"
+      ]
+    },
+    "DSH-OPS-05": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-OPS-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "DSH-27"
+      ]
+    },
+    "DSH-OPS-06": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-OPS-06",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-16"
+      ]
+    },
+    "DSH-PERF-01": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-PERF-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-17"
+      ]
+    },
+    "DSH-SCP-01": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-SCP-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-01"
+      ]
+    },
+    "DSH-SCP-02": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-SCP-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-02"
+      ]
+    },
+    "DSH-SCP-03": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-SCP-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "DSH-24"
+      ]
+    },
+    "DSH-SEC-01": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-SEC-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-18"
+      ]
+    },
+    "DSH-SEC-02": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-SEC-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-19"
+      ]
+    },
+    "DSH-TST-01": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-TST-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-20"
+      ]
+    },
+    "DSH-TST-02": {
+      "skill": "dashboard-standard",
+      "file": "skills/dashboard-standard/references/rules.md",
+      "anchor": "DSH-TST-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "DSH-21"
+      ]
+    },
+    "DSK-APP-01": {
       "skill": "desktop-app-standard",
       "file": "skills/desktop-app-standard/references/rules.md",
-      "anchor": "desktop-rules",
+      "anchor": "DSK-APP-01",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "DSK-01"
+      ]
     },
-    "DSK-02": {
+    "DSK-APP-02": {
       "skill": "desktop-app-standard",
       "file": "skills/desktop-app-standard/references/rules.md",
-      "anchor": "desktop-rules",
+      "anchor": "DSK-APP-02",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "DSK-02"
+      ]
     },
-    "DSK-05": {
+    "DSK-APP-05": {
       "skill": "desktop-app-standard",
       "file": "skills/desktop-app-standard/references/rules.md",
-      "anchor": "desktop-rules",
+      "anchor": "DSK-APP-05",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "DSK-05"
+      ]
     },
-    "DSK-07": {
+    "DSK-APP-09": {
       "skill": "desktop-app-standard",
       "file": "skills/desktop-app-standard/references/rules.md",
-      "anchor": "desktop-rules",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DSK-08": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/rules.md",
-      "anchor": "desktop-rules",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "DSK-09": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/rules.md",
-      "anchor": "desktop-rules",
+      "anchor": "DSK-APP-09",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
+      "replaces": [
+        "DSK-09"
+      ]
+    },
+    "DSK-CFG-04": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-CFG-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "CFG-04"
+      ]
+    },
+    "DSK-DAT-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-DAT-02",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": [
+        "DAT-02"
+      ]
+    },
+    "DSK-DAT-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-DAT-03",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": [
+        "DAT-03"
+      ]
+    },
+    "DSK-DAT-05": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-DAT-05",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DAT-05"
+      ]
+    },
+    "DSK-DAT-06": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-DAT-06",
+      "level": "MUST",
+      "minTier": "S",
+      "since": "1.1",
+      "replaces": [
+        "DAT-06"
+      ]
+    },
+    "DSK-DIAG-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "DSK-DIAG-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DIAG-01"
+      ]
+    },
+    "DSK-DIAG-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "DSK-DIAG-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DIAG-02"
+      ]
+    },
+    "DSK-DIAG-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "DSK-DIAG-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DIAG-03"
+      ]
+    },
+    "DSK-DIAG-04": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "DSK-DIAG-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DIAG-04"
+      ]
+    },
+    "DSK-DIAG-05": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "DSK-DIAG-05",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DIAG-05"
+      ]
+    },
+    "DSK-DIAG-06": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/diagnostics.md",
+      "anchor": "DSK-DIAG-06",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DIAG-06"
+      ]
+    },
+    "DSK-DOTNET-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "DSK-DOTNET-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
       "replaces": []
+    },
+    "DSK-DOTNET-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "DSK-DOTNET-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "DSK-HITL-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-HITL-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "DSK-HITL-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-HITL-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "DSK-HITL-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-HITL-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "DSK-IPC-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-IPC-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "SEC-14"
+      ]
+    },
+    "DSK-IPC-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-IPC-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "SEC-15"
+      ]
+    },
+    "DSK-IPC-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-IPC-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "SEC-16"
+      ]
+    },
+    "DSK-IPC-04": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-IPC-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "SEC-17"
+      ]
+    },
+    "DSK-PKG-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/packaging.md",
+      "anchor": "DSK-PKG-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "PKG-01"
+      ]
+    },
+    "DSK-PKG-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/rules.md",
+      "anchor": "DSK-PKG-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DSK-08"
+      ]
+    },
+    "DSK-PKG-04": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/packaging.md",
+      "anchor": "DSK-PKG-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "PKG-04"
+      ]
+    },
+    "DSK-SEC-26": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/local-software.md",
+      "anchor": "DSK-SEC-26",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "SEC-26"
+      ]
+    },
+    "DSK-UI-03": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "UI-03"
+      ]
+    },
+    "DSK-UI-04": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "DSK-UI-05": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-05",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "UI-05"
+      ]
+    },
+    "DSK-UI-06": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-06",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "UI-06"
+      ]
+    },
+    "DSK-UI-07": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-07",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "UI-07"
+      ]
+    },
+    "DSK-UI-08": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-08",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "4.0",
+      "replaces": []
+    },
+    "DSK-UI-12": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-12",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "UI-12"
+      ]
+    },
+    "DSK-UI-23": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-23",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "UI-23"
+      ]
+    },
+    "DSK-UI-25": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-25",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "UI-25"
+      ]
+    },
+    "DSK-UI-36": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/ui.md",
+      "anchor": "DSK-UI-36",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "UI-36"
+      ]
+    },
+    "DSK-UPD-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/packaging.md",
+      "anchor": "DSK-UPD-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MIG-05"
+      ]
+    },
+    "DSK-UPD-02": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/rules.md",
+      "anchor": "DSK-UPD-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "DSK-07"
+      ]
+    },
+    "DSK-WIN-01": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "DSK-WIN-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WIN-01"
+      ]
+    },
+    "DSK-WIN-06": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "DSK-WIN-06",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WIN-06"
+      ]
+    },
+    "DSK-WIN-07": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "DSK-WIN-07",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WIN-07"
+      ]
+    },
+    "DSK-WIN-10": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "DSK-WIN-10",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WIN-10"
+      ]
+    },
+    "DSK-WIN-13": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "DSK-WIN-13",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WIN-13"
+      ]
+    },
+    "DSK-WIN-15": {
+      "skill": "desktop-app-standard",
+      "file": "skills/desktop-app-standard/references/windows.md",
+      "anchor": "DSK-WIN-15",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WIN-15"
+      ]
     },
     "GEN-ACC-01": {
       "skill": "general-engineering-standard",
@@ -4043,400 +4438,497 @@
         "UI-39"
       ]
     },
-    "IND-01": {
+    "HMI-ACC-01": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-safety",
+      "anchor": "HMI-ACC-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "IND-43"
+      ]
+    },
+    "HMI-ACC-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-ACC-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "IND-44"
+      ]
+    },
+    "HMI-ACC-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-ACC-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "IND-45"
+      ]
+    },
+    "HMI-ACC-04": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-ACC-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "IND-46"
+      ]
+    },
+    "HMI-ACC-05": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-ACC-05",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "IND-47"
+      ]
+    },
+    "HMI-ALM-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-ALM-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-18"
+      ]
+    },
+    "HMI-ALM-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-ALM-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-19"
+      ]
+    },
+    "HMI-ALM-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-ALM-03",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-20"
+      ]
     },
-    "IND-02": {
+    "HMI-ALM-04": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-safety",
+      "anchor": "HMI-ALM-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-21"
+      ]
+    },
+    "HMI-AUD-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-AUD-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-26"
+      ]
+    },
+    "HMI-AUD-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-AUD-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-27"
+      ]
+    },
+    "HMI-AUD-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-AUD-03",
+      "level": "MUST",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": [
+        "IND-28"
+      ]
+    },
+    "HMI-COM-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-COM-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-04"
+      ]
+    },
+    "HMI-COM-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-COM-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-05"
+      ]
+    },
+    "HMI-COM-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-COM-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-06"
+      ]
+    },
+    "HMI-COM-04": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-COM-04",
+      "level": "SHOULD",
+      "minTier": "L",
+      "since": "1.1",
+      "replaces": [
+        "IND-08"
+      ]
+    },
+    "HMI-DAT-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-DAT-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-09"
+      ]
+    },
+    "HMI-DAT-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-DAT-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-10"
+      ]
+    },
+    "HMI-DAT-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-DAT-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-12"
+      ]
+    },
+    "HMI-DEP-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-DEP-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-39"
+      ]
+    },
+    "HMI-DEP-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-DEP-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-40"
+      ]
+    },
+    "HMI-DEP-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-DEP-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-41"
+      ]
+    },
+    "HMI-DEP-04": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-DEP-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-42"
+      ]
+    },
+    "HMI-HIS-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-HIS-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-29"
+      ]
+    },
+    "HMI-HIS-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-HIS-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-30"
+      ]
+    },
+    "HMI-HIS-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-HIS-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-31"
+      ]
+    },
+    "HMI-OPS-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-OPS-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-32"
+      ]
+    },
+    "HMI-OPS-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-OPS-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-33"
+      ]
+    },
+    "HMI-OPS-03": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-OPS-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-34"
+      ]
+    },
+    "HMI-SAFE-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-SAFE-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-01"
+      ]
+    },
+    "HMI-SAFE-02": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-SAFE-02",
       "level": "MUST NOT",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-02"
+      ]
     },
-    "IND-03": {
+    "HMI-SAFE-03": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-safety",
+      "anchor": "HMI-SAFE-03",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-03"
+      ]
     },
-    "IND-04": {
+    "HMI-SCR-01": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-comm",
+      "anchor": "HMI-SCR-01",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-22"
+      ]
     },
-    "IND-05": {
+    "HMI-SCR-02": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-comm",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-06": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-comm",
+      "anchor": "HMI-SCR-02",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-23"
+      ]
     },
-    "IND-08": {
+    "HMI-SCR-03": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-comm",
+      "anchor": "HMI-SCR-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-24"
+      ]
+    },
+    "HMI-SCR-04": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-SCR-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "IND-25"
+      ]
+    },
+    "HMI-SEC-01": {
+      "skill": "hmi-standard",
+      "file": "skills/hmi-standard/references/rules.md",
+      "anchor": "HMI-SEC-01",
       "level": "SHOULD",
       "minTier": "L",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-35"
+      ]
     },
-    "IND-09": {
+    "HMI-SEC-02": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-data",
+      "anchor": "HMI-SEC-02",
       "level": "MUST",
-      "minTier": "M",
+      "minTier": "L",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-36"
+      ]
     },
-    "IND-10": {
+    "HMI-SEC-03": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-data",
+      "anchor": "HMI-SEC-03",
       "level": "SHOULD",
-      "minTier": "M",
+      "minTier": "L",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-37"
+      ]
     },
-    "IND-12": {
+    "HMI-SEC-04": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-data",
+      "anchor": "HMI-SEC-04",
       "level": "SHOULD",
-      "minTier": "M",
+      "minTier": "L",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-38"
+      ]
     },
-    "IND-14": {
+    "HMI-WRT-01": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-write",
+      "anchor": "HMI-WRT-01",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-14"
+      ]
     },
-    "IND-15": {
+    "HMI-WRT-02": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-write",
+      "anchor": "HMI-WRT-02",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-15"
+      ]
     },
-    "IND-16": {
+    "HMI-WRT-03": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-write",
+      "anchor": "HMI-WRT-03",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-16"
+      ]
     },
-    "IND-17": {
+    "HMI-WRT-04": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-write",
+      "anchor": "HMI-WRT-04",
       "level": "MUST NOT",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "IND-17"
+      ]
     },
-    "IND-18": {
+    "HMI-WRT-05": {
       "skill": "hmi-standard",
       "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-alarm",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-19": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-alarm",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-20": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-alarm",
+      "anchor": "HMI-WRT-05",
       "level": "MUST",
       "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-21": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-alarm",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-22": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-hmi",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-23": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-hmi",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-24": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-hmi",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-25": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-hmi",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-26": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-users",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-27": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-users",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-28": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-users",
-      "level": "MUST",
-      "minTier": "L",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-29": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-hist",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-30": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-hist",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-31": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-hist",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-32": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-247",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-33": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-247",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-34": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-247",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-35": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-62443",
-      "level": "SHOULD",
-      "minTier": "L",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-36": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-62443",
-      "level": "MUST",
-      "minTier": "L",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-37": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-62443",
-      "level": "SHOULD",
-      "minTier": "L",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-38": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-62443",
-      "level": "SHOULD",
-      "minTier": "L",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-39": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-deploy",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-40": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-deploy",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-41": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-deploy",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-42": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-deploy",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "IND-43": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-acceptance",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "IND-44": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-acceptance",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "IND-45": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-acceptance",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "IND-46": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-acceptance",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "IND-47": {
-      "skill": "hmi-standard",
-      "file": "skills/hmi-standard/references/rules.md",
-      "anchor": "pb-acceptance",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
+      "since": "4.0",
       "replaces": []
     },
     "MCP-ENG-01": {
@@ -6203,995 +6695,973 @@
       "since": "4.0",
       "replaces": []
     },
-    "MIG-05": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/packaging.md",
-      "anchor": "packaging",
+    "MOB-APP-01": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-APP-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-01"
+      ]
+    },
+    "MOB-APP-02": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-APP-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-02"
+      ]
+    },
+    "MOB-APP-03": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-APP-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-03"
+      ]
+    },
+    "MOB-APP-04": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-APP-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-04"
+      ]
+    },
+    "MOB-APP-05": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-APP-05",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-05"
+      ]
+    },
+    "MOB-PRV-01": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-PRV-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-06"
+      ]
+    },
+    "MOB-PRV-02": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-PRV-02",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "MOB-07"
+      ]
     },
-    "MOB-01": {
+    "MOB-PRV-03": {
       "skill": "mobile-app-standard",
       "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-02": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-03": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-04": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-05": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-06": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-07": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
+      "anchor": "MOB-PRV-03",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "MOB-15"
+      ]
     },
-    "MOB-08": {
+    "MOB-REL-01": {
       "skill": "mobile-app-standard",
       "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-09": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
+      "anchor": "MOB-REL-01",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "MOB-14"
+      ]
     },
-    "MOB-10": {
+    "MOB-REL-02": {
       "skill": "mobile-app-standard",
       "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-11": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-12": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "MOB-14": {
-      "skill": "mobile-app-standard",
-      "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
+      "anchor": "MOB-REL-02",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "MOB-16"
+      ]
     },
-    "MOB-15": {
+    "MOB-SEC-01": {
       "skill": "mobile-app-standard",
       "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
+      "anchor": "MOB-SEC-01",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "MOB-08"
+      ]
     },
-    "MOB-16": {
+    "MOB-SEC-02": {
       "skill": "mobile-app-standard",
       "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
+      "anchor": "MOB-SEC-02",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "MOB-09"
+      ]
     },
-    "MOB-17": {
+    "MOB-SEC-03": {
       "skill": "mobile-app-standard",
       "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
+      "anchor": "MOB-SEC-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-10"
+      ]
+    },
+    "MOB-SEC-04": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-SEC-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-11"
+      ]
+    },
+    "MOB-SEC-05": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-SEC-05",
       "level": "SHOULD",
       "minTier": "M",
       "since": "2.1",
-      "replaces": []
+      "replaces": [
+        "MOB-17"
+      ]
     },
-    "MOB-18": {
+    "MOB-UI-01": {
       "skill": "mobile-app-standard",
       "file": "skills/mobile-app-standard/references/rules.md",
-      "anchor": "pf",
+      "anchor": "MOB-UI-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "MOB-12"
+      ]
+    },
+    "MOB-UI-02": {
+      "skill": "mobile-app-standard",
+      "file": "skills/mobile-app-standard/references/rules.md",
+      "anchor": "MOB-UI-02",
       "level": "SHOULD",
       "minTier": "M",
       "since": "2.1",
-      "replaces": []
+      "replaces": [
+        "MOB-18"
+      ]
     },
-    "PKG-01": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/packaging.md",
-      "anchor": "packaging",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "PKG-04": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/packaging.md",
-      "anchor": "packaging",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "SEC-14": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "security-ipc",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "SEC-15": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "security-ipc",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "SEC-16": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "security-ipc",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "SEC-17": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "security-ipc",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "SEC-26": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/local-software.md",
-      "anchor": "local-privilege",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "UI-03": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/ui.md",
-      "anchor": "ui-layout",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "UI-05": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/ui.md",
-      "anchor": "ui-layout",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "UI-06": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/ui.md",
-      "anchor": "ui-layout",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "UI-07": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/ui.md",
-      "anchor": "ui-layout",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "UI-12": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/ui.md",
-      "anchor": "ui-color-values",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "UI-23": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/ui.md",
-      "anchor": "ui-desktop-nav",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "UI-25": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/ui.md",
-      "anchor": "ui-desktop-nav",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "UI-36": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/ui.md",
-      "anchor": "ui-desktop-test",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "VIS-01": {
+    "VIS-CAL-01": {
       "skill": "machine-vision-standard",
       "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-metrics",
+      "anchor": "VIS-CAL-01",
       "level": "MUST",
       "minTier": "M",
       "since": "2.0",
-      "replaces": []
+      "replaces": [
+        "VIS-17"
+      ]
     },
-    "VIS-02": {
+    "VIS-CAL-02": {
       "skill": "machine-vision-standard",
       "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-metrics",
+      "anchor": "VIS-CAL-02",
       "level": "MUST",
       "minTier": "M",
       "since": "2.0",
-      "replaces": []
+      "replaces": [
+        "VIS-18"
+      ]
     },
-    "VIS-03": {
+    "VIS-CAL-03": {
       "skill": "machine-vision-standard",
       "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-metrics",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-04": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-trace",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-05": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-trace",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-06": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-regression",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-07": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-regression",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-08": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-regression",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-09": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-10": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-isolation",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-11": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-12": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-isolation",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-13": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-pipeline",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-14": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-pipeline",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-15": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-pipeline",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-16": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-pipeline",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-17": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-recipe",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-18": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-recipe",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-19": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-recipe",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-20": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-21": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-22": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-23": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-24": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-models",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-25": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-models",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-26": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-models",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-27": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-pipeline",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-28": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-metrics",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-29": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-recipe",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-30": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-models",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.0",
-      "replaces": []
-    },
-    "VIS-32": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-pipeline",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "VIS-33": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-trace",
+      "anchor": "VIS-CAL-03",
       "level": "MUST",
       "minTier": "M",
       "since": "2.1",
-      "replaces": []
+      "replaces": [
+        "VIS-35"
+      ]
     },
-    "VIS-34": {
+    "VIS-CAL-04": {
       "skill": "machine-vision-standard",
       "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-faults",
+      "anchor": "VIS-CAL-04",
       "level": "MUST",
       "minTier": "M",
-      "since": "2.1",
-      "replaces": []
+      "since": "2.0",
+      "replaces": [
+        "VIS-19"
+      ]
     },
-    "VIS-35": {
+    "VIS-CAL-05": {
       "skill": "machine-vision-standard",
       "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-recipe",
+      "anchor": "VIS-CAL-05",
       "level": "MUST",
       "minTier": "M",
-      "since": "2.1",
-      "replaces": []
+      "since": "2.0",
+      "replaces": [
+        "VIS-29"
+      ]
     },
-    "VIS-36": {
+    "VIS-CAL-06": {
       "skill": "machine-vision-standard",
       "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-faults",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "VIS-37": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-isolation",
+      "anchor": "VIS-CAL-06",
       "level": "SHOULD",
       "minTier": "M",
       "since": "2.1",
-      "replaces": []
+      "replaces": [
+        "VIS-42"
+      ]
     },
-    "VIS-38": {
+    "VIS-CAL-07": {
       "skill": "machine-vision-standard",
       "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-isolation",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "VIS-39": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-pipeline",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "VIS-40": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-pipeline",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "VIS-41": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-models",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "VIS-42": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-recipe",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "2.1",
-      "replaces": []
-    },
-    "VIS-43": {
-      "skill": "machine-vision-standard",
-      "file": "skills/machine-vision-standard/references/rules.md",
-      "anchor": "vis-recipe",
+      "anchor": "VIS-CAL-07",
       "level": "MUST",
       "minTier": "M",
       "since": "2.1",
-      "replaces": []
+      "replaces": [
+        "VIS-43"
+      ]
     },
-    "WEB-01": {
+    "VIS-CAM-01": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-CAM-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-09"
+      ]
+    },
+    "VIS-CAM-02": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-CAM-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-37"
+      ]
+    },
+    "VIS-CAM-03": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-CAM-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-10"
+      ]
+    },
+    "VIS-CAM-04": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-CAM-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-11"
+      ]
+    },
+    "VIS-CAM-05": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-CAM-05",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-38"
+      ]
+    },
+    "VIS-CAM-06": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-CAM-06",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-12"
+      ]
+    },
+    "VIS-FLT-01": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-FLT-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-20"
+      ]
+    },
+    "VIS-FLT-02": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-FLT-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-21"
+      ]
+    },
+    "VIS-FLT-03": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-FLT-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-22"
+      ]
+    },
+    "VIS-FLT-04": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-FLT-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-23"
+      ]
+    },
+    "VIS-FLT-05": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-FLT-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-36"
+      ]
+    },
+    "VIS-FLT-06": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-FLT-06",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-34"
+      ]
+    },
+    "VIS-LAT-01": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-LAT-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-13"
+      ]
+    },
+    "VIS-LAT-02": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-LAT-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-15"
+      ]
+    },
+    "VIS-LAT-03": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-LAT-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-14"
+      ]
+    },
+    "VIS-LAT-04": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-LAT-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-16"
+      ]
+    },
+    "VIS-LAT-05": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-LAT-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-27"
+      ]
+    },
+    "VIS-LAT-06": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-LAT-06",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-32"
+      ]
+    },
+    "VIS-LAT-07": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-LAT-07",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-39"
+      ]
+    },
+    "VIS-LAT-08": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-LAT-08",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-40"
+      ]
+    },
+    "VIS-MDL-01": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MDL-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-24"
+      ]
+    },
+    "VIS-MDL-02": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MDL-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-25"
+      ]
+    },
+    "VIS-MDL-03": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MDL-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-30"
+      ]
+    },
+    "VIS-MDL-04": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MDL-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-41"
+      ]
+    },
+    "VIS-MDL-05": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MDL-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-26"
+      ]
+    },
+    "VIS-MET-01": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MET-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-01"
+      ]
+    },
+    "VIS-MET-02": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MET-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-02"
+      ]
+    },
+    "VIS-MET-03": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MET-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-03"
+      ]
+    },
+    "VIS-MET-04": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-MET-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-28"
+      ]
+    },
+    "VIS-REG-01": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-REG-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-06"
+      ]
+    },
+    "VIS-REG-02": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-REG-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-07"
+      ]
+    },
+    "VIS-REG-03": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-REG-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-08"
+      ]
+    },
+    "VIS-TRC-01": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-TRC-01",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-04"
+      ]
+    },
+    "VIS-TRC-02": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-TRC-02",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.0",
+      "replaces": [
+        "VIS-05"
+      ]
+    },
+    "VIS-TRC-03": {
+      "skill": "machine-vision-standard",
+      "file": "skills/machine-vision-standard/references/rules.md",
+      "anchor": "VIS-TRC-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "2.1",
+      "replaces": [
+        "VIS-33"
+      ]
+    },
+    "WEB-API-01": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-front",
+      "anchor": "WEB-API-01",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-09"
+      ]
     },
-    "WEB-02": {
+    "WEB-API-02": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-front",
+      "anchor": "WEB-API-02",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-10"
+      ]
     },
-    "WEB-03": {
+    "WEB-API-03": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-front",
+      "anchor": "WEB-API-03",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-11"
+      ]
+    },
+    "WEB-API-04": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-API-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-12"
+      ]
+    },
+    "WEB-AUTH-01": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-AUTH-01",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-13"
+      ]
     },
-    "WEB-04": {
+    "WEB-AUTH-02": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-front",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-05": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-front",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-06": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-front",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-07": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-front",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-08": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-front",
-      "level": "MUST NOT",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-09": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-api",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-10": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-api",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-11": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-api",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-12": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-api",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-13": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-api",
+      "anchor": "WEB-AUTH-02",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-14"
+      ]
     },
-    "WEB-14": {
+    "WEB-DATA-01": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-api",
+      "anchor": "WEB-DATA-01",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-23"
+      ]
     },
-    "WEB-16": {
+    "WEB-DATA-02": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-sec",
+      "anchor": "WEB-DATA-02",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-24"
+      ]
     },
-    "WEB-17": {
+    "WEB-DATA-03": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-sec",
+      "anchor": "WEB-DATA-03",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-25"
+      ]
     },
-    "WEB-18": {
+    "WEB-DATA-04": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-sec",
+      "anchor": "WEB-DATA-04",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-26"
+      ]
     },
-    "WEB-19": {
+    "WEB-OPS-01": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-sec",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-20": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-sec",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-21": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-sec",
+      "anchor": "WEB-OPS-01",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-27"
+      ]
     },
-    "WEB-23": {
+    "WEB-OPS-02": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-24": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-data",
+      "anchor": "WEB-OPS-02",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-28"
+      ]
     },
-    "WEB-25": {
+    "WEB-OPS-03": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-26": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-data",
-      "level": "MUST",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-27": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-ops",
+      "anchor": "WEB-OPS-03",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-30"
+      ]
     },
-    "WEB-28": {
+    "WEB-OPS-04": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-ops",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-30": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-ops",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WEB-31": {
-      "skill": "web-app-standard",
-      "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-ops",
+      "anchor": "WEB-OPS-04",
       "level": "SHOULD",
       "minTier": "L",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-31"
+      ]
     },
-    "WEB-32": {
+    "WEB-OPS-05": {
       "skill": "web-app-standard",
       "file": "skills/web-app-standard/references/rules.md",
-      "anchor": "pe-ops",
+      "anchor": "WEB-OPS-05",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-32"
+      ]
     },
-    "WIN-01": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/windows.md",
-      "anchor": "windows-paths",
+    "WEB-SEC-01": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-SEC-01",
       "level": "SHOULD",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-16"
+      ]
     },
-    "WIN-06": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/windows.md",
-      "anchor": "windows-files",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WIN-07": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/windows.md",
-      "anchor": "windows-av",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WIN-10": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/windows.md",
-      "anchor": "windows-encoding",
-      "level": "SHOULD",
-      "minTier": "M",
-      "since": "1.1",
-      "replaces": []
-    },
-    "WIN-13": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/windows.md",
-      "anchor": "windows-process",
+    "WEB-SEC-02": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-SEC-02",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-17"
+      ]
     },
-    "WIN-15": {
-      "skill": "desktop-app-standard",
-      "file": "skills/desktop-app-standard/references/windows.md",
-      "anchor": "windows-process",
+    "WEB-SEC-03": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-SEC-03",
       "level": "MUST",
       "minTier": "M",
       "since": "1.1",
-      "replaces": []
+      "replaces": [
+        "WEB-18"
+      ]
+    },
+    "WEB-SEC-04": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-SEC-04",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-19"
+      ]
+    },
+    "WEB-SEC-05": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-SEC-05",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-20"
+      ]
+    },
+    "WEB-SEC-06": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-SEC-06",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-21"
+      ]
+    },
+    "WEB-UI-01": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-UI-01",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-01"
+      ]
+    },
+    "WEB-UI-02": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-UI-02",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-02"
+      ]
+    },
+    "WEB-UI-03": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-UI-03",
+      "level": "MUST",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-03"
+      ]
+    },
+    "WEB-UI-04": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-UI-04",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-04"
+      ]
+    },
+    "WEB-UI-05": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-UI-05",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-05"
+      ]
+    },
+    "WEB-UI-06": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-UI-06",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-06"
+      ]
+    },
+    "WEB-UI-07": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-UI-07",
+      "level": "SHOULD",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-07"
+      ]
+    },
+    "WEB-UI-08": {
+      "skill": "web-app-standard",
+      "file": "skills/web-app-standard/references/rules.md",
+      "anchor": "WEB-UI-08",
+      "level": "MUST NOT",
+      "minTier": "M",
+      "since": "1.1",
+      "replaces": [
+        "WEB-08"
+      ]
     }
   }
 }
