@@ -29,7 +29,7 @@ claude plugin install engineering-standards@asckye-standards
 | Web | [web-app-standard](skills/web-app-standard/SKILL.md) | | [规则](skills/web-app-standard/references/rules.md) | 4.0 |
 | 移动 App | [mobile-app-standard](skills/mobile-app-standard/SKILL.md) | | [规则](skills/mobile-app-standard/references/rules.md) | 4.0 |
 
-所有项目都用通用规范。这些规范都还没有实测数据，也没有外部评审。
+所有项目都用通用规范，支持按风险子域混合定级（如整体按 `M` 级，写入审批与设备在线写入按 `L` 级）。规则全部使用带命名空间的永久编号（`GEN-*`、`MCP-*`、`DSK-*`、`HMI-*` 等），避免与下游项目偏差编号冲突。
 
 ## 怎么起作用
 
@@ -46,9 +46,9 @@ Skill 只能提醒，不能强制：代理可能没加载，也可能没照做�
 
 ## 版本与变更
 
-通用规范和各 skill 各自标明版本和状态，全量永久规则索引生成在 `manifest/rule-index.json`。发布时同时改 `.claude-plugin/plugin.json` 的 `version`，已安装插件的人靠它收到更新。版本与永久编号规则见 [GEN-META-01](skills/general-engineering-standard/references/00-purpose.md#GEN-META-01) 和 [GEN-GOV-07](skills/general-engineering-standard/references/00-purpose.md#GEN-GOV-07)，变更见 [CHANGELOG.md](CHANGELOG.md)。
+通用规范和各 skill 各自标明版本和状态，全量永久规则索引生成在 `manifest/rule-index.json`，从 `v1.1` / `v2.x` / `v3.0` 升级至 `v4.0` 的完整编号映射见 [MIGRATION-v4.md](MIGRATION-v4.md)。发布时同时改 `.claude-plugin/plugin.json` 的 `version`，已安装插件的人靠它收到更新。版本与永久编号规则见 [GEN-META-01](skills/general-engineering-standard/references/00-purpose.md#GEN-META-01) 和 [GEN-GOV-07](skills/general-engineering-standard/references/00-purpose.md#GEN-GOV-07)，变更见 [CHANGELOG.md](CHANGELOG.md)。
 
-改动规范后运行 `python build-tools/check_standards.py`，它核对内部链接、规则编号、理由行、第 24 节、版本号、模板里的清单、skill 的基本格式和插件名称，并确认已发布的 MUST 没有被降级、删除或缩小等级范围。检查脚本的测试：`python -m unittest discover -s build-tools`。
+改动规范后运行 `python build-tools/check_standards.py`（更新索引与迁移表分别加 `--write-index`、`--write-migration`），它核对内部链接与锚点、永久规则编号、理由行、第 24 节、`manifest/rule-index.json`、`MIGRATION-v4.md`、版本号、模板里的清单、`SKILL.md` 250 行预算和插件名称，并确认同一主版本内已发布的 MUST 没有被降级、删除或缩小等级范围。检查脚本的测试：`python -m unittest discover -s build-tools`。
 
 `evals/` 里是 skill 的测试用例，用 Claude Code 运行（需要先登录），结果写到 `evals/results/`：
 

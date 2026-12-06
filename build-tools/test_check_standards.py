@@ -283,6 +283,16 @@ class CheckStandardsTests(unittest.TestCase):
         self.assertTrue(any("GEN-SEC-99, which was replaced or deprecated" in p for p in ref_problems))
         self.assertTrue(any("SEC-01, which was replaced or deprecated" in p for p in ref_problems))
 
+        # Verify MIGRATION-v4.md deterministic generation and drift check.
+        cs.write_migration_v4(self.root)
+        self.assertEqual(cs.check_migration_v4(self.root), [])
+        self.write(cs.MIGRATION_V4_PATH, "stale\n")
+        self.assertIn("out of date", cs.check_migration_v4(self.root)[0])
+
+        # Verify v4+ rejects legacy 2-part rule ids in rule-index check.
+        self.write(f"{cs.GENERAL}/references/legacy.md", "- **MAY** `AB-01` 旧两段编号。\n")
+        self.assertTrue(any("must use 3-part permanent format" in p for p in cs.check_rule_index(self.root, self.rules())))
+
 
 if __name__ == "__main__":
     unittest.main()

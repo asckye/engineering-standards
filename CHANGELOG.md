@@ -1,12 +1,33 @@
 # Changelog
 
-All notable changes to this repository are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Version numbers follow rule G-07.
+All notable changes to this repository are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Version numbers follow rule GEN-GOV-07 and GEN-META-01.
 
 ## [Unreleased]
 
 ## [4.0] - 2026-12-06
 
-Major evolution incorporating production feedback from heavy industrial engineering software and multi-agent workflows. Introduces permanent namespaced rule IDs (`GEN-*`, `MCP-*`, `DSK-*`, `HMI-*`, `VIS-*`, `DSH-*`, `WEB-*`, `MOB-*`) with inline HTML anchors and a machine-verified `manifest/rule-index.json`, recalibrates `S / M / L` tiers with hybrid component tiering (`GEN-GOV-14`) to eliminate MUST inflation, and establishes multi-agent separation of powers, anti-loosening ratchets (`GEN-ENF-04`), and two-commit directory migration equivalence (`GEN-QUAL-19`). See `MIGRATION-v4.md` (added in Batch 4) for full `v1.1` / `v2.x` / `v3.0` → `v4.0` mappings.
+`general-engineering-standard`, `mcp-server-standard`, `hmi-standard`, `desktop-app-standard`, `web-app-standard` and `mobile-app-standard` are released at 4.0; `machine-vision-standard` and `dashboard-standard` are drafts at 0.3. This major release folds back production lessons from heavy industrial engineering workbenches (TIA Portal Openness MCP & desktop host) and multi-agent development workflows. See [MIGRATION-v4.md](MIGRATION-v4.md) for the complete `v1.1` / `v2.0` / `v2.1` / `v3.0` → `v4.0` mapping table and upgrade checklist.
+
+### Added
+
+- **Permanent namespaced rule IDs and machine index (`GEN-META-01`)**: Every rule now uses a permanent `<SKILL_NS>-<DOMAIN>-nn` ID (`GEN-*`, `MCP-*`, `DSK-*`, `HMI-*`, `VIS-*`, `DSH-*`, `WEB-*`, `MOB-*`) with an explicit inline HTML anchor (`<a id="..."></a>`), eliminating collisions with downstream project deviation IDs (`DEV-GEN-nn`, `DEV-MCP-nn`, etc.). `manifest/rule-index.json` maps every `ruleId` to `skill`, `file`, `anchor`, `level`, `minTier`, `since` and `replaces`, verified by `build-tools/check_standards.py`.
+- **Hybrid component tiering (`GEN-GOV-14`) and conflict resolution stack (`GEN-GOV-13`)**: Projects may govern their overall codebase at tier `M` while opting high-risk subsystems (write approval, online device writes, project corruption prevention) into tier `L` without writing exemption ADRs for low-risk modules. Downstream projects declare a five-level precedence stack in `docs/standards/README.md`.
+- **Multi-agent separation of powers, anti-loosening ratchets and move-then-wire equivalence**: Section 19 formalizes Maintainer, Architect/Orchestrator, Sandbox Worker (`GEN-AI-04`) and Independent Reviewer (`GEN-AI-05`); Section 24 adds `GEN-ENF-04` (`check-loosening` / `check-ratchet` over test pass floors, skip caps, analyzer warning baselines and `swallow` counts); Section 4.7 adds `GEN-QUAL-19` (pure `git mv` commit separated from namespace/reference wiring commit with symbol/hash equivalence proof).
+- **`mcp-server-standard` 4.0 (graduated from draft)**:
+  - Architecture Profiles: **Profile A (Stateless Wrapper)** vs **Profile B (Stateful Engineering Host)** with explicit lifecycle tools, HTTP session affinity (`MCP-PRO-25`, `MCP-PRO-26`), and mandatory Host/Worker process isolation for native/COM SDKs (`MCP-ENG-02`).
+  - Client compatibility and context budget: `MCP-TL-15` forbids root-level `oneOf`/`allOf`/`anyOf` in `inputSchema` (validated deterministically at host admission with `INVALID_ARGUMENT`), `MCP-TL-16` introduces `lite` catalog tiering and `tools/list` byte budgets for 80+ tool servers, and `MCP-TL-17` requires a schema-verified single-source example catalog.
+  - High-risk write safety kit: Three-stage write protection (`dryRun` default at `[L]`, state/input-hash bound `planHash` returning `PLAN_STALE`, verified pre-write backup returning `BACKUP_UNAVAILABLE`), `workbench:<name>` dispatch-time credential substitution (`MCP-WS-45`), and the persistent call-scoped `unsettled` ledger (`MCP-WS-23`, `MCP-WS-24`, `MCP-WS-41`) with optional deterministic readback settlement (`MCP-WS-21`).
+- **Desktop and HMI Human-in-the-Loop, dual-target .NET, and testable A11Y**:
+  - `DSK-HITL-01`–`03` and `HMI-WRT-05`: 500 ms input shield after AI navigation/popups, 1.5 s human activity preemption block, `Enter` never triggers approval, no "Approve All", and protocol-isolated AI control channel.
+  - `DSK-DOTNET-01` and `DSK-DOTNET-02` (mirrored in L1 C#): Explicit `StringComparison.Ordinal*` and `CultureInfo.InvariantCulture` across `.NET Framework 4.8` (NLS) and modern `.NET` (ICU), plus strict STA/MTA COM apartment thread affinity without UI `.Result`/`.Wait()` or `Task.Run` marshaling.
+  - `DSK-UI-04` and `DSK-UI-08`: Automated WCAG 2.2 AA static token contrast assertions, zero hardcoded color scans, and recursive UIA `AutomationProperties.Name` assertions rejecting empty strings and CLR type names.
+- `MIGRATION-v4.md`: Deterministically generated cross-version migration guide covering all `v1.1` (including Domains A and C), `v2.0`, `v2.1` and `v3.0` rule IDs.
+
+### Changed
+
+- **Recalibrated `S / M / L` tiers and reduced MUST inflation**: Marked S-tier mandatory redlines explicitly with `[S+]`, moved heavy industrial write-preview/approval/tamper-evident audit/off-host backup/formal site acceptance rules to `[L]`, and lowered 25 stylistic or organizational ceremony rules (including single-implementation interfaces, 5-line duplication threshold, ADR folder path `docs/adr/` vs `docs/standards/decisions/`, MCP `snake_case` vs `PascalCase` naming preset, loopback/isolated-VM HTTP bearer token when `Host`/`Origin` and write approval are active, and non-safety IT ledgers) from `MUST` to `SHOULD`.
+- Replaced whole-session write lockout on `OUTCOME_UNKNOWN` (`ERR-08`, `WS-23`) with a persistent target/call-scoped `unsettled` ledger (`GEN-ERR-08`, `MCP-WS-23`) that blocks duplicate writes to the same target (`SAME_CALL_UNSETTLED`) and warns on `Save` (`UNSETTLED_CALLS`) while keeping read-only diagnostics available.
+- Tightened `SKILL.md` budget check in `build-tools/check_standards.py` from 500 lines to 250 lines and forbade inline rule definitions inside `SKILL.md`.
 
 ## [3.0] - 2026-11-05
 
@@ -146,7 +167,8 @@ Changes made when the handbook moved from one HTML file to this repository. They
 - The directory tree in section 2.6 now includes `docs/plan` and `docs/postmortems`, which rules DOC-11 and BUG-06 name.
 - Section 6.11 now points at rule DSK-08 for signing, because section 14.1 has no signing rule.
 
-[Unreleased]: https://github.com/asckye/engineering-standards/compare/v3.0...HEAD
+[Unreleased]: https://github.com/asckye/engineering-standards/compare/v4.0...HEAD
+[4.0]: https://github.com/asckye/engineering-standards/compare/v3.0...v4.0
 [3.0]: https://github.com/asckye/engineering-standards/compare/v2.1...v3.0
 [2.1]: https://github.com/asckye/engineering-standards/compare/v2.0...v2.1
 [2.0]: https://github.com/asckye/engineering-standards/releases/tag/v2.0

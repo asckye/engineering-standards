@@ -1144,7 +1144,7 @@
       "file": "skills/general-engineering-standard/references/02-architecture.md",
       "anchor": "GEN-ARC-01",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "ARC-01"
@@ -1166,7 +1166,7 @@
       "file": "skills/general-engineering-standard/references/02-architecture.md",
       "anchor": "GEN-ARC-03",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "ARC-03"
@@ -1309,7 +1309,7 @@
       "file": "skills/general-engineering-standard/references/15-build-release.md",
       "anchor": "GEN-BLD-01",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "BLD-01"
@@ -1672,7 +1672,7 @@
       "file": "skills/general-engineering-standard/references/03-code.md",
       "anchor": "GEN-CODE-06",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "CODE-06"
@@ -1727,7 +1727,7 @@
       "file": "skills/general-engineering-standard/references/03-code.md",
       "anchor": "GEN-CODE-15",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "2.1",
       "replaces": [
         "CODE-15"
@@ -1738,7 +1738,7 @@
       "file": "skills/general-engineering-standard/references/03-code.md",
       "anchor": "GEN-CODE-16",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "2.1",
       "replaces": [
         "CODE-16"
@@ -1749,7 +1749,7 @@
       "file": "skills/general-engineering-standard/references/03-code.md",
       "anchor": "GEN-CODE-17",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "2.1",
       "replaces": [
         "CODE-17"
@@ -1870,7 +1870,7 @@
       "file": "skills/general-engineering-standard/references/14-dependencies.md",
       "anchor": "GEN-DEP-03",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "DEP-03"
@@ -2240,7 +2240,7 @@
       "file": "skills/general-engineering-standard/references/05-errors.md",
       "anchor": "GEN-ERR-01",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "ERR-01"
@@ -2806,7 +2806,7 @@
       "file": "skills/general-engineering-standard/references/17-compatibility.md",
       "anchor": "GEN-MIG-01",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "MIG-01"
@@ -3323,7 +3323,7 @@
       "file": "skills/general-engineering-standard/references/01-principles.md",
       "anchor": "GEN-PRIN-14",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "P-14"
@@ -3367,7 +3367,7 @@
       "file": "skills/general-engineering-standard/references/01-principles.md",
       "anchor": "GEN-PRIN-21",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "P-21"
@@ -3378,7 +3378,7 @@
       "file": "skills/general-engineering-standard/references/01-principles.md",
       "anchor": "GEN-PRIN-22",
       "level": "MUST NOT",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "P-22"
@@ -3400,7 +3400,7 @@
       "file": "skills/general-engineering-standard/references/01-principles.md",
       "anchor": "GEN-PRIN-25",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "P-25"
@@ -3510,7 +3510,7 @@
       "file": "skills/general-engineering-standard/references/04-quality.md",
       "anchor": "GEN-QUAL-15",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "Q-15"
@@ -3596,7 +3596,7 @@
       "file": "skills/general-engineering-standard/references/18-process-review-git.md",
       "anchor": "GEN-REV-01",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "REV-01"
@@ -3640,7 +3640,7 @@
       "file": "skills/general-engineering-standard/references/18-process-review-git.md",
       "anchor": "GEN-REV-05",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "REV-05"
@@ -3948,7 +3948,7 @@
       "file": "skills/general-engineering-standard/references/06-security.md",
       "anchor": "GEN-SEC-35",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "2.1",
       "replaces": [
         "SEC-35"
@@ -3959,7 +3959,7 @@
       "file": "skills/general-engineering-standard/references/06-security.md",
       "anchor": "GEN-SEC-36",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "2.1",
       "replaces": [
         "SEC-36"
@@ -3970,7 +3970,7 @@
       "file": "skills/general-engineering-standard/references/06-security.md",
       "anchor": "GEN-SEC-37",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "2.1",
       "replaces": [
         "SEC-37"
@@ -3981,7 +3981,7 @@
       "file": "skills/general-engineering-standard/references/06-security.md",
       "anchor": "GEN-SEC-38",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "2.1",
       "replaces": [
         "SEC-38"
@@ -4113,7 +4113,7 @@
       "file": "skills/general-engineering-standard/references/12-testing.md",
       "anchor": "GEN-TST-08",
       "level": "MUST",
-      "minTier": "S",
+      "minTier": "M",
       "since": "1.1",
       "replaces": [
         "TST-08"
@@ -5099,7 +5099,7 @@
       "file": "skills/mcp-server-standard/references/04-engineering-adapters.md",
       "anchor": "MCP-ENG-15",
       "level": "MUST",
-      "minTier": "M",
+      "minTier": "L",
       "since": "2.0",
       "replaces": [
         "ENG-15",
@@ -5331,6 +5331,7 @@
       "minTier": "M",
       "since": "2.0",
       "replaces": [
+        "MCP-04",
         "PRO-09"
       ]
     },
@@ -6243,7 +6244,7 @@
       "file": "skills/mcp-server-standard/references/03-write-safety.md",
       "anchor": "MCP-WS-05",
       "level": "MUST",
-      "minTier": "M",
+      "minTier": "L",
       "since": "2.0",
       "replaces": [
         "MCP-23",
@@ -6482,7 +6483,7 @@
       "file": "skills/mcp-server-standard/references/03-write-safety.md",
       "anchor": "MCP-WS-26",
       "level": "MUST",
-      "minTier": "M",
+      "minTier": "L",
       "since": "2.0",
       "replaces": [
         "WS-26"
@@ -6691,7 +6692,7 @@
       "file": "skills/mcp-server-standard/references/03-write-safety.md",
       "anchor": "MCP-WS-45",
       "level": "MUST",
-      "minTier": "M",
+      "minTier": "L",
       "since": "4.0",
       "replaces": []
     },

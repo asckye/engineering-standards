@@ -21,6 +21,7 @@ from pathlib import Path
 
 GENERAL = "skills/general-engineering-standard"
 RULE_INDEX_PATH = "manifest/rule-index.json"
+MIGRATION_V4_PATH = "MIGRATION-v4.md"
 SKILL_MAX_LINES = 250
 
 SKILL_NAMESPACES = {
@@ -484,14 +485,14 @@ def check_manifests(root):
     return problems
 
 
-def min_tier_of(rule, s_tier_ids):
+def min_tier_of(rule, s_tier_ids, explicit_s_mode=False):
     if rule.tier == "L":
         return "L"
     if rule.tier == "M+":
         return "M"
     if rule.tier == "S+":
         return "S"
-    if rule.rule_id in s_tier_ids:
+    if not explicit_s_mode and rule.rule_id in s_tier_ids:
         return "S"
     return "M"
 
@@ -561,6 +562,7 @@ def build_rule_index(root, rules=None):
     version, _ = current_version(root)
     version = version or "0.0"
     s_tier_ids = general_minimum_ids(root)
+    explicit_s_mode = any(r.tier == "S+" for r in rules)
     existing_rules = {}
     index_path = root / RULE_INDEX_PATH
     if index_path.exists():
@@ -584,7 +586,7 @@ def build_rule_index(root, rules=None):
             "file": r.path,
             "anchor": r.anchor,
             "level": r.level,
-            "minTier": min_tier_of(r, s_tier_ids),
+            "minTier": min_tier_of(r, s_tier_ids, explicit_s_mode),
             "since": since,
             "replaces": rep,
         }
@@ -646,9 +648,13 @@ def check_rule_index(root, rules):
         anchors_by_file[rel], _ = file_anchors(read(root, rel))
 
     s_tier_ids = general_minimum_ids(root)
+    explicit_s_mode = any(r.tier == "S+" for r in rules)
     live_by_id = {r.rule_id: r for r in rules}
+    enforce_three_part = bool(version and int(version.split(".")[0]) >= 4)
 
     for r in sorted(rules, key=lambda x: x.rule_id):
+        if enforce_three_part and r.rule_id.count("-") != 2:
+            problems.append(f"{r.path}:{r.line}: {r.rule_id} must use 3-part permanent format <NS>-<DOMAIN>-nn in v4+")
         entry = indexed.get(r.rule_id)
         if entry is None:
             problems.append(f"{RULE_INDEX_PATH}: lacks active rule {r.rule_id}")
@@ -661,7 +667,7 @@ def check_rule_index(root, rules):
             "file": r.path,
             "anchor": r.anchor,
             "level": r.level,
-            "minTier": min_tier_of(r, s_tier_ids),
+            "minTier": min_tier_of(r, s_tier_ids, explicit_s_mode),
         }
         for key, expected_val in expected_fields.items():
             if entry.get(key) != expected_val:
@@ -699,6 +705,198 @@ def check_rule_index(root, rules):
                     )
 
     return problems
+
+
+def _natural_id_key(rule_id):
+    parts = rule_id.split("-")
+    return tuple(int(p) if p.isdigit() else p for p in parts)
+
+
+def build_migration_v4(root):
+    """Deterministically generate MIGRATION-v4.md from manifest/rule-index.json and v1.1/v3.0 tags."""
+    idx_data = json.loads(read(root, RULE_INDEX_PATH))
+    indexed = idx_data["rules"]
+
+    v11_rules = {}
+    for rel, content in git_tag_markdown(root, "v1.1").items():
+        for r in parse_rules(content, rel):
+            v11_rules[r.rule_id] = r
+
+    v30_rules = {}
+    for rel, content in git_tag_markdown(root, "v3.0").items():
+        for r in parse_rules(content, rel):
+            v30_rules[r.rule_id] = r
+
+    # Reverse map: old_id -> list of (new_id, entry)
+    old_to_new = {}
+    for new_id, entry in sorted(indexed.items(), key=lambda kv: _natural_id_key(kv[0])):
+        if entry.get("deprecated"):
+            continue
+        for old_id in entry.get("replaces", []):
+            old_to_new.setdefault(old_id, []).append((new_id, entry))
+
+    def fmt_link(new_id, entry):
+        return f"[`{new_id}`]({entry['file']}#{entry['anchor']})"
+
+    lines = [
+        "# 《工程开发规范》v4.0 迁移与旧编号全量对照表",
+        "",
+        "> 本文件由 `python build-tools/check_standards.py --write-migration` 从 `manifest/rule-index.json` 与 Git 历史标签（`v1.1`、`v2.0`、`v2.1`、`v3.0`）确定性生成（`GEN-PRIN-26`）。请勿手工编辑映射表。",
+        "",
+        "## 1. 下游项目一键切入指南（`v1.1` / `v2.x` / `v3.0` → `v4.0`）",
+        "",
+        "1. **更新规范声明与混合定级**：在项目 `README.md` 与 `CLAUDE.md` / `AGENTS.md` 将版本升至 `4.0`。工业工程工作台（如 `AutomationEngineeringWorkbench`、`EplanWorkbench`）可按 [`GEN-GOV-14`](skills/general-engineering-standard/references/00-purpose.md#GEN-GOV-14) 声明“整体按 `M` 级，写入审批、设备在线写入与防工程损坏链路按 `L` 级”，并在 MCP 服务中声明所属架构档位（**Profile A 无状态包装** vs **Profile B 有状态工程宿主**）。",
+        "2. **声明五级冲突裁决栈与偏差前缀**：在 `docs/standards/README.md` 写入五级裁决顺序（[`GEN-GOV-13`](skills/general-engineering-standard/references/00-purpose.md#GEN-GOV-13)），将项目自身的长期偏差编号改为 `DEV-GEN-nn`、`DEV-MCP-nn`、`DEV-DSK-nn`、`DEV-HMI-nn` 等前缀，消除与上游永久编号撞车。",
+        "3. **清理冗余豁免 ADR**：对照下方 **2.1 降级减负表** 与 **2.2 收归 `[L]` 表**，归档或移除此前因工具命名大小写（现支持 `PascalCase` 或 `snake_case` 二选一）、ADR 目录位置（现支持 `docs/adr/` 或 `docs/standards/decisions/`）、无商业代码签名证书、本机隔离网络免静态密钥及纯管理台账而被迫编写的豁免 ADR。",
+        "4. **脚本化替换旧规则引用**：直接读取机器索引 `manifest/rule-index.json` 的 `replaces` 字段（或对照下方第 3、4 节总表），将代码注释、门禁脚本、ADR 与文档中的旧编号批量替换为 `v4.0` 永久 `ruleId` 与 `<file>#<ruleId>` 稳定锚点。",
+        "5. **核对 `v4.0` 新增实战红线**：重点核对根级 Schema 禁组合器（[`MCP-TL-15`](skills/mcp-server-standard/references/02-tool-design.md#MCP-TL-15)）、`OUTCOME_UNKNOWN` 调用级 `unsettled` 未决账本（[`MCP-WS-23`](skills/mcp-server-standard/references/03-write-safety.md#MCP-WS-23)）、工作台凭据符号引用 `workbench:<name>`（[`MCP-WS-45`](skills/mcp-server-standard/references/03-write-safety.md#MCP-WS-45)）、人机共驾 500 ms 防误触（[`DSK-HITL-01`](skills/desktop-app-standard/references/ui.md#DSK-HITL-01)）、`net48`（NLS）与现代 `.NET`（ICU）双目标确定性及 COM 套间亲和（[`DSK-DOTNET-01`](skills/desktop-app-standard/references/windows.md#DSK-DOTNET-01)、[`DSK-DOTNET-02`](skills/desktop-app-standard/references/windows.md#DSK-DOTNET-02)）、可机器断言无障碍（[`DSK-UI-04`](skills/desktop-app-standard/references/ui.md#DSK-UI-04)、[`DSK-UI-08`](skills/desktop-app-standard/references/ui.md#DSK-UI-08)）、防放宽棘轮门禁（[`GEN-ENF-04`](skills/general-engineering-standard/references/24-enforcement.md#GEN-ENF-04)）与目录搬迁两步提交等价铁律（[`GEN-QUAL-19`](skills/general-engineering-standard/references/04-quality.md#GEN-QUAL-19)）。",
+        "",
+        "---",
+        "",
+        "## 2. `v3.0 → v4.0` 级别与分级调整汇总",
+        "",
+        "### 2.1 从 `MUST` 降级为 `SHOULD`（消除中小项目合规税）",
+        "",
+        "| `v3.0` 编号 | `v3.0` 级别 | `v4.0` 永久编号 | `v4.0` 级别 | 最低适用等级 |",
+        "|---|---|---|---|---|",
+    ]
+
+    lowered_rows = []
+    l_tier_rows = []
+    raised_or_new_rows = []
+
+    for new_id, entry in sorted(indexed.items(), key=lambda kv: _natural_id_key(kv[0])):
+        if entry.get("deprecated"):
+            continue
+        rep_v30 = [oid for oid in entry.get("replaces", []) if oid in v30_rules]
+        if not rep_v30:
+            raised_or_new_rows.append(
+                f"| —（`v4.0` 新增） | — | {fmt_link(new_id, entry)} | `{entry['level']}` | `{entry['minTier']}` |"
+            )
+            continue
+        for oid in rep_v30:
+            old_r = v30_rules[oid]
+            if old_r.level.startswith("MUST") and not entry["level"].startswith("MUST"):
+                lowered_rows.append(
+                    f"| `{oid}` | `{old_r.level}` | {fmt_link(new_id, entry)} | `{entry['level']}` | `{entry['minTier']}` |"
+                )
+            elif not old_r.level.startswith("MUST") and entry["level"].startswith("MUST"):
+                raised_or_new_rows.append(
+                    f"| `{oid}` | `{old_r.level}` | {fmt_link(new_id, entry)} | `{entry['level']}` | `{entry['minTier']}` |"
+                )
+            if old_r.tier != "L" and entry["minTier"] == "L":
+                old_t = old_r.tier or "M+"
+                l_tier_rows.append(
+                    f"| `{oid}` | `{old_r.level}`（`{old_t}`） | {fmt_link(new_id, entry)} | `{entry['level']}` | `L` |"
+                )
+
+    lines.extend(lowered_rows or ["| — | — | — | — | — |"])
+    lines.extend([
+        "",
+        "### 2.2 收归 `[L]` 级的高可靠与工业重资产规则",
+        "",
+        "| `v3.0` 编号 | `v3.0` 级别与范围 | `v4.0` 永久编号 | `v4.0` 级别 | 最低适用等级 |",
+        "|---|---|---|---|---|",
+    ])
+    lines.extend(l_tier_rows or ["| — | — | — | — | — |"])
+    lines.extend([
+        "",
+        "### 2.3 `v4.0` 新增永久规则与升格规则",
+        "",
+        "| 原编号 | 原级别 | `v4.0` 永久编号 | `v4.0` 级别 | 最低适用等级 |",
+        "|---|---|---|---|---|",
+    ])
+    lines.extend(raised_or_new_rows or ["| — | — | — | — | — |"])
+
+    # Section 3: v1.1 Domain A (MCP-*) and Domain C (VND-*) -> v4.0
+    v11_legacy_ids = sorted(
+        [oid for oid in old_to_new if oid in v11_rules and oid not in v30_rules],
+        key=_natural_id_key,
+    )
+    lines.extend([
+        "",
+        "---",
+        "",
+        "## 3. `v1.1` 领域 A（`MCP-*`）与领域 C（`VND-*`）→ `v4.0` 跨代映射表",
+        "",
+        "供直接从 `v1.1`（`ec8e722`）升级至 `v4.0` 的工程项目对照使用：",
+        "",
+        "| `v1.1` 编号 | `v1.1` 级别 | `v4.0` 永久编号（含稳定锚点） |",
+        "|---|---|---|",
+    ])
+    for oid in v11_legacy_ids:
+        old_lvl = v11_rules[oid].level
+        targets = "、".join(f"{fmt_link(nid, ent)}（`{ent['level']}`）" for nid, ent in old_to_new[oid])
+        lines.append(f"| `{oid}` | `{old_lvl}` | {targets} |")
+    if not v11_legacy_ids:
+        lines.append("| — | — | — |")
+
+    # Section 4: Full v2.0 / v2.1 / v3.0 (and general v1.1) -> v4.0 mapping by skill
+    lines.extend([
+        "",
+        "---",
+        "",
+        "## 4. `v1.1–v3.0` 全量旧编号 → `v4.0` 永久 `ruleId` 总对照表",
+        "",
+    ])
+    skill_order = [
+        ("general-engineering-standard", "4.1 通用工程规范（`GEN-*`）"),
+        ("mcp-server-standard", "4.2 MCP 服务规范（`MCP-*`）"),
+        ("desktop-app-standard", "4.3 桌面与本机软件规范（`DSK-*`）"),
+        ("hmi-standard", "4.4 上位机规范（`HMI-*`）"),
+        ("machine-vision-standard", "4.5 视觉软件规范（`VIS-*`，草稿 0.3）"),
+        ("dashboard-standard", "4.6 大屏规范（`DSH-*`，草稿 0.3）"),
+        ("web-app-standard", "4.7 Web 规范（`WEB-*`）"),
+        ("mobile-app-standard", "4.8 移动 App 规范（`MOB-*`）"),
+    ]
+
+    v11_domain_ac = set(v11_legacy_ids)
+    for skill_key, heading in skill_order:
+        lines.extend([
+            f"### {heading}",
+            "",
+            "| 旧编号（`v1.1–v3.0`） | `v4.0` 永久编号 | 级别 | `minTier` | 首次引入 |",
+            "|---|---|---|---|---|",
+        ])
+        rows_added = 0
+        # List every old ID mapped into this skill (excluding v1.1 MCP-xx/VND-xx already in Sec 3, or include inline!)
+        skill_pairs = []
+        for new_id, entry in sorted(indexed.items(), key=lambda kv: _natural_id_key(kv[0])):
+            if entry.get("deprecated") or entry.get("skill") != skill_key:
+                continue
+            v3_olds = [oid for oid in entry.get("replaces", []) if oid not in v11_domain_ac]
+            v11_ac_olds = [oid for oid in entry.get("replaces", []) if oid in v11_domain_ac]
+            if v3_olds:
+                for oid in v3_olds:
+                    old_disp = f"`{oid}`" + (f"（1.1: {', '.join(f'`{x}`' for x in v11_ac_olds)}）" if v11_ac_olds else "")
+                    skill_pairs.append((oid, old_disp, new_id, entry))
+        for _, old_disp, new_id, entry in sorted(skill_pairs, key=lambda item: _natural_id_key(item[0])):
+            lines.append(
+                f"| {old_disp} | {fmt_link(new_id, entry)} | `{entry['level']}` | `{entry['minTier']}` | `{entry['since']}` |"
+            )
+            rows_added += 1
+        if rows_added == 0:
+            lines.append("| — | — | — | — | — |")
+        lines.append("")
+
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def write_migration_v4(root):
+    text = build_migration_v4(root)
+    (root / MIGRATION_V4_PATH).write_bytes(text.encode("utf-8"))
+    return text
+
+
+def check_migration_v4(root):
+    mig_path = root / MIGRATION_V4_PATH
+    if not mig_path.exists():
+        return []
+    expected = build_migration_v4(root)
+    actual = read(root, MIGRATION_V4_PATH)
+    if actual != expected:
+        return [f"{MIGRATION_V4_PATH}: is out of date with manifest/rule-index.json (run check_standards.py --write-migration)"]
+    return []
 
 
 def check_line_endings(root):
@@ -757,6 +955,7 @@ def run_checks(root):
     problems += check_skills(root)
     problems += check_manifests(root)
     problems += check_rule_index(root, rules)
+    problems += check_migration_v4(root)
     problems += check_line_endings(root)
     problems += check_against_tag(root, rules)
     return rules, problems
@@ -766,12 +965,15 @@ def main():
     parser = argparse.ArgumentParser(description="Check the standards repository.")
     parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent), help="repository root")
     parser.add_argument("--write-index", action="store_true", help="generate or update manifest/rule-index.json")
+    parser.add_argument("--write-migration", action="store_true", help="generate or update MIGRATION-v4.md")
     args = parser.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     root = Path(args.root)
     if args.write_index:
         write_rule_index(root)
+    if args.write_migration:
+        write_migration_v4(root)
     rules, problems = run_checks(root)
     for problem in problems:
         print(problem)
